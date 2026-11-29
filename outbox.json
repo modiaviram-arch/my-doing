@@ -1,9 +1,72 @@
 {
- "generated": "2026-11-28T08:38:44.112Z",
+ "generated": "2026-11-29T04:57:33.766Z",
  "app": "0.34",
  "note": "נכתב על ידי My Doing בטלפון — קריאה בלבד עבור Claude",
- "since_last_sync": "2026-11-27T05:28:57.405Z",
- "events_since_last_sync": [],
+ "since_last_sync": "2026-11-28T08:38:49.344Z",
+ "events_since_last_sync": [
+  {
+   "ts": "2026-11-28T08:38:57.979Z",
+   "type": "done",
+   "id": "mw7p7i5l9m73h",
+   "device": "טלפון",
+   "extId": "cl-garden-20261108-2",
+   "title": "קני כורכום – לשטוף, לייבש בצל 2–3 ימים, ואז מקרר/מקפיא",
+   "list": "גינה",
+   "date": "2026-11-29"
+  },
+  {
+   "ts": "2026-11-28T15:17:33.198Z",
+   "type": "done",
+   "id": "mw7p7i5jwvcum",
+   "device": "טלפון",
+   "extId": "claude-20261108-kurkum-seedlings",
+   "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה, 6 תרד",
+   "list": null,
+   "date": "2026-11-30"
+  },
+  {
+   "ts": "2026-11-28T15:17:36.707Z",
+   "type": "done",
+   "id": "mwrdvqau4p5im",
+   "device": "טלפון",
+   "extId": "cl-garden-20261122-6",
+   "title": "לדווח לקלוד: תווית דשן ההדר, ספירת יבול הרימון/אשכולית ומה נשתל איפה",
+   "list": "גינה",
+   "date": "2026-11-29"
+  },
+  {
+   "ts": "2026-11-28T15:17:50.360Z",
+   "type": "done",
+   "id": "mwrdvqauiadv4",
+   "device": "טלפון",
+   "extId": "cl-garden-20261122-8",
+   "title": "גזר (4.3) – דילול שני ל-3–4 ס\"מ",
+   "list": "גינה",
+   "date": "2026-12-01"
+  },
+  {
+   "ts": "2026-11-28T15:18:07.280Z",
+   "type": "done",
+   "id": "mw7p7i5juh0zu",
+   "device": "טלפון",
+   "extId": "claude-20261108-kurkum-plant",
+   "title": "מכל 4.1 – שתילת חסה, תרד ומנגולד",
+   "list": null,
+   "date": "2026-12-02"
+  },
+  {
+   "ts": "2026-11-28T15:18:49.053Z",
+   "type": "snoozed",
+   "id": "mwrdvqavvhjla",
+   "device": "טלפון",
+   "extId": "cl-garden-20261122-9",
+   "title": "לבנדר (5.2) – נשאר בפינה המכל",
+   "list": "גינה",
+   "date": "2026-11-28",
+   "from": "2026-12-04",
+   "to": "2026-11-28"
+  }
+ ],
  "recent_events": [
   {
    "ts": "2026-11-08T13:17:51.564Z",
@@ -1314,6 +1377,68 @@
    "title": "לשנות השקייה ל 2×5",
    "list": null,
    "date": "2026-11-26"
+  },
+  {
+   "ts": "2026-11-28T08:38:57.979Z",
+   "type": "done",
+   "id": "mw7p7i5l9m73h",
+   "device": "טלפון",
+   "extId": "cl-garden-20261108-2",
+   "title": "קני כורכום – לשטוף, לייבש בצל 2–3 ימים, ואז מקרר/מקפיא",
+   "list": "גינה",
+   "date": "2026-11-29"
+  },
+  {
+   "ts": "2026-11-28T15:17:33.198Z",
+   "type": "done",
+   "id": "mw7p7i5jwvcum",
+   "device": "טלפון",
+   "extId": "claude-20261108-kurkum-seedlings",
+   "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה, 6 תרד",
+   "list": null,
+   "date": "2026-11-30"
+  },
+  {
+   "ts": "2026-11-28T15:17:36.707Z",
+   "type": "done",
+   "id": "mwrdvqau4p5im",
+   "device": "טלפון",
+   "extId": "cl-garden-20261122-6",
+   "title": "לדווח לקלוד: תווית דשן ההדר, ספירת יבול הרימון/אשכולית ומה נשתל איפה",
+   "list": "גינה",
+   "date": "2026-11-29"
+  },
+  {
+   "ts": "2026-11-28T15:17:50.360Z",
+   "type": "done",
+   "id": "mwrdvqauiadv4",
+   "device": "טלפון",
+   "extId": "cl-garden-20261122-8",
+   "title": "גזר (4.3) – דילול שני ל-3–4 ס\"מ",
+   "list": "גינה",
+   "date": "2026-12-01"
+  },
+  {
+   "ts": "2026-11-28T15:18:07.280Z",
+   "type": "done",
+   "id": "mw7p7i5juh0zu",
+   "device": "טלפון",
+   "extId": "claude-20261108-kurkum-plant",
+   "title": "מכל 4.1 – שתילת חסה, תרד ומנגולד",
+   "list": null,
+   "date": "2026-12-02"
+  },
+  {
+   "ts": "2026-11-28T15:18:49.053Z",
+   "type": "snoozed",
+   "id": "mwrdvqavvhjla",
+   "device": "טלפון",
+   "extId": "cl-garden-20261122-9",
+   "title": "לבנדר (5.2) – נשאר בפינה המכל",
+   "list": "גינה",
+   "date": "2026-11-28",
+   "from": "2026-12-04",
+   "to": "2026-11-28"
   }
  ],
  "open_tasks": [
@@ -1321,36 +1446,18 @@
    "id": "mw4xrlqwtt5xg",
    "extId": "tt-6ade36175a56b43b4e289e09",
    "title": "להתחיל לעשות תרגילי כח",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": null,
-   "rollovers": 22,
+   "rollovers": 23,
    "overdue": false
   },
   {
    "id": "mw4xrlqwtx2bd",
    "extId": "tt-6ade35ea5a56b43b4e289dfa",
    "title": "להוסיף שיעור פלדנקרייז מהאינטרנט",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": null,
-   "rollovers": 22,
-   "overdue": false
-  },
-  {
-   "id": "mw7p7i5juh0zu",
-   "extId": "claude-20261108-kurkum-plant",
-   "title": "מכל 4.1 – שתילת חסה, תרד ומנגולד",
-   "date": "2026-12-02",
-   "list": null,
-   "rollovers": 0,
-   "overdue": false
-  },
-  {
-   "id": "mw7p7i5jwvcum",
-   "extId": "claude-20261108-kurkum-seedlings",
-   "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה, 6 תרד",
-   "date": "2026-11-30",
-   "list": null,
-   "rollovers": 0,
+   "rollovers": 23,
    "overdue": false
   },
   {
@@ -1363,48 +1470,39 @@
    "overdue": false
   },
   {
-   "id": "mw7p7i5l9m73h",
-   "extId": "cl-garden-20261108-2",
-   "title": "קני כורכום – לשטוף, לייבש בצל 2–3 ימים, ואז מקרר/מקפיא",
-   "date": "2026-11-29",
-   "list": "גינה",
-   "rollovers": 0,
-   "overdue": false
-  },
-  {
    "id": "mw7p7i5mqieyg",
    "extId": "cl-garden-20261108-4",
    "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה (ערבית/רומית), 6 תרד",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "גינה",
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mw7p7i5qondot",
    "extId": "cl-nyc-20261108-6",
    "title": "ביטוח נסיעות לחו\"ל 15–30.12, לרחל ולי",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "נסיעות",
-   "rollovers": 7,
+   "rollovers": 8,
    "overdue": false
   },
   {
    "id": "mw7p7i5r5pm8i",
    "extId": "cl-nyc-20261108-8",
    "title": "ג׳אז בניו יורק – לבחור מתוך דוח המועדונים (מגיע 27.11) ולהזמין",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "נסיעות",
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
    "id": "mw7p7i5r9u9m7",
    "extId": "cl-nyc-20261108-7",
    "title": "לקנות מתנות לגל (7) ואדם (4) לנסיעה",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "נסיעות",
-   "rollovers": 3,
+   "rollovers": 4,
    "overdue": false
   },
   {
@@ -1447,72 +1545,54 @@
    "id": "mwmeszzleo9l2",
    "extId": null,
    "title": "לבדוק בחנות גוגל את ההתחייבויות בכל חשבונות הדואר שלי",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": null,
-   "rollovers": 9,
+   "rollovers": 10,
    "overdue": false
   },
   {
    "id": "mwrdvqaq1zsvw",
    "extId": "cl-garden-20261122-2",
    "title": "פסיפלורות (6.2, 6.3) – ברזל כלאטי וגיזום ניקוי",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "גינה",
-   "rollovers": 2,
+   "rollovers": 3,
    "overdue": false
   },
   {
    "id": "mwrdvqaqs5zxx",
    "extId": "cl-garden-20261122-3",
    "title": "מלכודות בירה לשבלולים – לרוקן ולמלא",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "גינה",
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mwrdvqar3c7q1",
    "extId": "cl-garden-20261122-5",
    "title": "אשכולית (2.1) – לפנות את דשא הנוי סביב הגזע",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": "גינה",
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
    "id": "mwrdvqarga4nv",
    "extId": "cl-garden-20261122-4",
    "title": "ראש המערכת – ניקוי מסנן וצילום מסך הבקר",
-   "date": "2026-11-28",
-   "list": "גינה",
-   "rollovers": 1,
-   "overdue": false
-  },
-  {
-   "id": "mwrdvqau4p5im",
-   "extId": "cl-garden-20261122-6",
-   "title": "לדווח לקלוד: תווית דשן ההדר, ספירת יבול הרימון/אשכולית ומה נשתל איפה",
    "date": "2026-11-29",
    "list": "גינה",
-   "rollovers": 0,
-   "overdue": false
-  },
-  {
-   "id": "mwrdvqauiadv4",
-   "extId": "cl-garden-20261122-8",
-   "title": "גזר (4.3) – דילול שני ל-3–4 ס\"מ",
-   "date": "2026-12-01",
-   "list": "גינה",
-   "rollovers": 0,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mwrdvqavvhjla",
    "extId": "cl-garden-20261122-9",
-   "title": "לבנדר (5.2) – להחליט: נשאר בפינה או עובר לעציץ נפרד",
-   "date": "2026-12-04",
+   "title": "לבנדר (5.2) – נשאר בפינה המכל",
+   "date": "2026-11-29",
    "list": "גינה",
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
@@ -1654,9 +1734,9 @@
    "id": "mx05rt7apg9a1",
    "extId": "gm-1a21d9b5b38fa527",
    "title": "לפנות ל-BM Images (sales@bmimages.com) לבקשת תמונות ברזולוציה גבוהה של דיוקנאות פיום",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "list": null,
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   }
  ],
@@ -1686,6 +1766,30 @@
    "list": null
   },
   {
+   "id": "mw7p7i5juh0zu",
+   "extId": "claude-20261108-kurkum-plant",
+   "title": "מכל 4.1 – שתילת חסה, תרד ומנגולד",
+   "status": "done",
+   "doneAt": "2026-11-28T15:18:02.272Z",
+   "list": null
+  },
+  {
+   "id": "mw7p7i5jwvcum",
+   "extId": "claude-20261108-kurkum-seedlings",
+   "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה, 6 תרד",
+   "status": "done",
+   "doneAt": "2026-11-28T15:17:28.194Z",
+   "list": null
+  },
+  {
+   "id": "mw7p7i5l9m73h",
+   "extId": "cl-garden-20261108-2",
+   "title": "קני כורכום – לשטוף, לייבש בצל 2–3 ימים, ואז מקרר/מקפיא",
+   "status": "done",
+   "doneAt": "2026-11-28T08:38:52.975Z",
+   "list": "גינה"
+  },
+  {
    "id": "mw7p7i5lt649u",
    "extId": "cl-garden-20261108-1",
    "title": "כורכום (מכל 4.1) – לשלוף את קני השורש",
@@ -1710,14 +1814,6 @@
    "list": "גינה"
   },
   {
-   "id": "mwauy7hh717bc",
-   "extId": null,
-   "title": "המשך מחר",
-   "status": "done",
-   "doneAt": "2026-11-14T11:54:34.897Z",
-   "list": null
-  },
-  {
    "id": "mwav1mmvi26s6",
    "extId": null,
    "title": "לבדוק לימון לאחר ריסוס",
@@ -1732,14 +1828,6 @@
    "status": "done",
    "doneAt": "2026-11-20T05:06:48.303Z",
    "list": "גינה"
-  },
-  {
-   "id": "mwgcwlysrd4fg",
-   "extId": "cl-fiji-20261114-1",
-   "title": "לשלוח לדלית (dalit@ofakim.co.il) את טיסות נעמה לפיג'י",
-   "status": "done",
-   "doneAt": "2026-11-14T21:53:42.468Z",
-   "list": "נסיעות"
   },
   {
    "id": "mwhi0hvfjwd5a",
@@ -1870,11 +1958,27 @@
    "list": "גינה"
   },
   {
+   "id": "mwrdvqau4p5im",
+   "extId": "cl-garden-20261122-6",
+   "title": "לדווח לקלוד: תווית דשן ההדר, ספירת יבול הרימון/אשכולית ומה נשתל איפה",
+   "status": "done",
+   "doneAt": "2026-11-28T15:17:31.703Z",
+   "list": "גינה"
+  },
+  {
    "id": "mwrdvqauhd3qy",
    "extId": "cl-garden-20261122-7",
    "title": "לימון (מכל 1) – גירוד 5–10 ס\"מ מצע והחלפה בקומפוסט",
    "status": "done",
    "doneAt": "2026-11-25T22:17:20.287Z",
+   "list": "גינה"
+  },
+  {
+   "id": "mwrdvqauiadv4",
+   "extId": "cl-garden-20261122-8",
+   "title": "גזר (4.3) – דילול שני ל-3–4 ס\"מ",
+   "status": "done",
+   "doneAt": "2026-11-28T15:17:45.350Z",
    "list": "גינה"
   },
   {
@@ -1919,9 +2023,9 @@
   }
  ],
  "stats": {
-  "open": 38,
+  "open": 33,
   "overdue": 0,
-  "stuck": 5,
+  "stuck": 6,
   "lists": [
    {
     "name": "רעיונות",
@@ -1941,7 +2045,7 @@
    },
    {
     "name": "גינה",
-    "open": 24
+    "open": 21
    },
    {
     "name": "קניות",
