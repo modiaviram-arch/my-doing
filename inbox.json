@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:52:10+02:00",
+ "generated": "2026-11-30T06:52:22+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -177,22 +177,6 @@
    "list": "trips",
    "source": "claude",
    "note": "תזכורת ב-3.1.2027. מועד אחרון לתשלום: 17.1.2027."
-  },
-  {
-   "id": "gm-1a1df40b3e61b7ee",
-   "title": "משלוח FedEx מהונג קונג – לבחור איסוף עצמי מנקודת חלוקה או להמתין לשחרור ממכס",
-   "date": "2026-11-15",
-   "source": "delivery",
-   "note": "מקור: FedEx Israel, 15.11.2026.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1881928548439144430|msg-f:1881928548439144430"
-  },
-  {
-   "id": "gm-1a1de2dda32d2a60",
-   "title": "לעדכן אמצעי תשלום ב-Spotify Premium Duo (התשלום נכשל)",
-   "date": "2026-11-15",
-   "source": "email",
-   "note": "מקור: Spotify, 15.11.2026.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1881909660864031328|msg-f:1881909660864031328"
   },
   {
    "id": "cl-shop-20261115-pashtidot",
@@ -467,30 +451,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-25cviemqqs20m3venhj5kof0ss_20261129T061500Z",
-   "date": "2026-11-29",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20261129T094000Z",
-   "date": "2026-11-29",
-   "title": "יואב – סיום",
-   "start": "11:40",
-   "end": "11:41",
-   "location": null
-  },
-  {
-   "id": "cal-c9i38e9mchhmcb9hc8p68b9k6thj0bb2c9gjabb46li34cr270pmcdhp6s",
-   "date": "2026-11-29",
-   "title": "רופאת שיניים",
-   "start": "19:00",
-   "end": "20:00",
-   "location": null
-  },
-  {
    "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261130T070500Z",
    "date": "2026-11-30",
    "title": "יואב – התחלה",
@@ -632,6 +592,22 @@
    "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
    "start": "16:55",
    "end": "17:05",
+   "location": null
+  },
+  {
+   "id": "cal-25cviemqqs20m3venhj5kof0ss_20261213T061500Z",
+   "date": "2026-12-13",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20261213T094000Z",
+   "date": "2026-12-13",
+   "title": "יואב – סיום",
+   "start": "11:40",
+   "end": "11:41",
    "location": null
   }
  ]
