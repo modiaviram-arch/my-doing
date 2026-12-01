@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:52:22+02:00",
+ "generated": "2026-12-01T06:52:58+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -177,13 +177,6 @@
    "list": "trips",
    "source": "claude",
    "note": "תזכורת ב-3.1.2027. מועד אחרון לתשלום: 17.1.2027."
-  },
-  {
-   "id": "cl-shop-20261115-pashtidot",
-   "title": "קניות לשתי פשטידות העלים",
-   "date": "2026-11-16",
-   "source": "claude",
-   "note": "לקנות: 8 ביצים · 200 גרם פטה · גביע שמנת חמוצה (200 מ\"ל) · 200 גרם גבינה לבנה 9% או ריקוטה (רק אחת מהן) · 100 גרם גבינה צהובה מגוררת.\nלבדוק אם יש בבית: קמח (3 כפות) · בצל יבש 1 · אגוז מוסקט · שמן זית · כרישה 1 (או בצל ירוק מהגינה במקומה)."
   },
   {
    "id": "gm-1a1ee6c32286438c",
@@ -447,41 +440,17 @@
    "source": "email",
    "note": "מקור: British Museum (ESstudyroom), 27.11.2026 – תשובה לבקשת הגישה למחקר.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882902554223869283|msg-f:1883025493642421543"
+  },
+  {
+   "id": "gm-1a22cb8ee2abd01b",
+   "title": "לחדש ביטוח רכב – הביטוח הנוכחי בהראל מסתיים",
+   "date": "2026-12-01",
+   "source": "email",
+   "note": "ממייל של הראל ביטוח מ-30.11.2026 (התקבל אחרי ריצת הבוקר הקודמת).",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883291408742993947|msg-f:1883291408742993947"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261130T070500Z",
-   "date": "2026-11-30",
-   "title": "יואב – התחלה",
-   "start": "09:05",
-   "end": "09:06",
-   "location": null
-  },
-  {
-   "id": "cal-6krmcopp6cp6abb164rm4b9kcli34b9p6dgm4b9h68s62db469i30dr26g",
-   "date": "2026-11-30",
-   "title": "Parents meeting",
-   "start": "09:30",
-   "end": "10:30",
-   "location": null
-  },
-  {
-   "id": "cal-cli38d346pgm4b9l6hj62b9k70r30b9p6sq30b9oc8q64d9g70sjidb46o",
-   "date": "2026-11-30",
-   "title": "דר סאמר גסטרו",
-   "start": "12:15",
-   "end": "13:15",
-   "location": null
-  },
-  {
-   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20261130T112500Z",
-   "date": "2026-11-30",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
   {
    "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261201T053000Z",
    "date": "2026-12-01",
@@ -528,6 +497,14 @@
    "title": "דלית",
    "start": "10:10",
    "end": "11:10",
+   "location": null
+  },
+  {
+   "id": "cal-cgr64eb26di3gb9l68q68b9k6komab9ocdj6ab9g6op36c9jcorj2e9p70",
+   "date": "2026-12-03",
+   "title": "משלוח ראמן",
+   "start": "13:50",
+   "end": "13:55",
    "location": null
   },
   {
@@ -608,6 +585,22 @@
    "title": "יואב – סיום",
    "start": "11:40",
    "end": "11:41",
+   "location": null
+  },
+  {
+   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261214T070500Z",
+   "date": "2026-12-14",
+   "title": "יואב – התחלה",
+   "start": "09:05",
+   "end": "09:06",
+   "location": null
+  },
+  {
+   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20261214T112500Z",
+   "date": "2026-12-14",
+   "title": "יואב – סיום",
+   "start": "13:25",
+   "end": "13:26",
    "location": null
   }
  ]
