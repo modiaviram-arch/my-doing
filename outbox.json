@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T06:19:17.899Z",
+ "generated": "2026-12-02T07:05:40.070Z",
  "app": "0.34",
  "note": "נכתב על ידי My Doing בטלפון — קריאה בלבד עבור Claude",
- "since_last_sync": "2026-11-29T04:57:38.465Z",
+ "since_last_sync": "2026-11-30T06:19:22.809Z",
  "events_since_last_sync": [],
  "recent_events": [
   {
@@ -1383,18 +1383,18 @@
    "id": "mw4xrlqwtt5xg",
    "extId": "tt-6ade36175a56b43b4e289e09",
    "title": "להתחיל לעשות תרגילי כח",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": null,
-   "rollovers": 24,
+   "rollovers": 26,
    "overdue": false
   },
   {
    "id": "mw4xrlqwtx2bd",
    "extId": "tt-6ade35ea5a56b43b4e289dfa",
    "title": "להוסיף שיעור פלדנקרייז מהאינטרנט",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": null,
-   "rollovers": 24,
+   "rollovers": 26,
    "overdue": false
   },
   {
@@ -1410,45 +1410,45 @@
    "id": "mw7p7i5mqieyg",
    "extId": "cl-garden-20261108-4",
    "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה (ערבית/רומית), 6 תרד",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "גינה",
-   "rollovers": 3,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mw7p7i5qondot",
    "extId": "cl-nyc-20261108-6",
    "title": "ביטוח נסיעות לחו\"ל 15–30.12, לרחל ולי",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "נסיעות",
-   "rollovers": 9,
+   "rollovers": 11,
    "overdue": false
   },
   {
    "id": "mw7p7i5r5pm8i",
    "extId": "cl-nyc-20261108-8",
    "title": "ג׳אז בניו יורק – לבחור מתוך דוח המועדונים (מגיע 27.11) ולהזמין",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "נסיעות",
-   "rollovers": 2,
+   "rollovers": 4,
    "overdue": false
   },
   {
    "id": "mw7p7i5r9u9m7",
    "extId": "cl-nyc-20261108-7",
    "title": "לקנות מתנות לגל (7) ואדם (4) לנסיעה",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "נסיעות",
-   "rollovers": 5,
+   "rollovers": 7,
    "overdue": false
   },
   {
    "id": "mw7p7i5sna0kw",
    "extId": "cl-nyc-20261108-9",
    "title": "כרטיסים מתוזמנים מראש: 9/11 Memorial Museum (שלישי 22.12 בוקר), Frick, Neue Galerie (17.12)",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "list": "נסיעות",
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
@@ -1482,54 +1482,54 @@
    "id": "mwmeszzleo9l2",
    "extId": null,
    "title": "לבדוק בחנות גוגל את ההתחייבויות בכל חשבונות הדואר שלי",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": null,
-   "rollovers": 11,
+   "rollovers": 13,
    "overdue": false
   },
   {
    "id": "mwrdvqaq1zsvw",
    "extId": "cl-garden-20261122-2",
    "title": "פסיפלורות (6.2, 6.3) – ברזל כלאטי וגיזום ניקוי",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "גינה",
-   "rollovers": 4,
+   "rollovers": 6,
    "overdue": false
   },
   {
    "id": "mwrdvqaqs5zxx",
    "extId": "cl-garden-20261122-3",
    "title": "מלכודות בירה לשבלולים – לרוקן ולמלא",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "גינה",
-   "rollovers": 3,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mwrdvqar3c7q1",
    "extId": "cl-garden-20261122-5",
    "title": "אשכולית (2.1) – לפנות את דשא הנוי סביב הגזע",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "גינה",
-   "rollovers": 2,
+   "rollovers": 4,
    "overdue": false
   },
   {
    "id": "mwrdvqarga4nv",
    "extId": "cl-garden-20261122-4",
    "title": "ראש המערכת – ניקוי מסנן וצילום מסך הבקר",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "גינה",
-   "rollovers": 3,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mwrdvqavvhjla",
    "extId": "cl-garden-20261122-9",
    "title": "לבנדר (5.2) – נשאר בפינה המכל",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": "גינה",
-   "rollovers": 2,
+   "rollovers": 4,
    "overdue": false
   },
   {
@@ -1671,9 +1671,18 @@
    "id": "mx05rt7apg9a1",
    "extId": "gm-1a21d9b5b38fa527",
    "title": "לפנות ל-BM Images (sales@bmimages.com) לבקשת תמונות ברזולוציה גבוהה של דיוקנאות פיום",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "list": null,
-   "rollovers": 2,
+   "rollovers": 4,
+   "overdue": false
+  },
+  {
+   "id": "mx5s7jc4ob2tr",
+   "extId": "gm-1a22cb8ee2abd01b",
+   "title": "לחדש ביטוח רכב – הביטוח הנוכחי בהראל מסתיים",
+   "date": "2026-12-02",
+   "list": null,
+   "rollovers": 1,
    "overdue": false
   }
  ],
@@ -1764,30 +1773,6 @@
    "title": "לאסוף תרופות",
    "status": "done",
    "doneAt": "2026-11-24T07:29:48.368Z",
-   "list": null
-  },
-  {
-   "id": "mwi5f9w9c0m2k",
-   "extId": null,
-   "title": "קונפידור 350, שק אדמה, שתילי עלים: תרד טורקי, חסות",
-   "status": "done",
-   "doneAt": "2026-11-16T09:08:16.215Z",
-   "list": null
-  },
-  {
-   "id": "mwib9g8rejxig",
-   "extId": "cl-shop-20261115-pashtidot",
-   "title": "קניות לשתי פשטידות העלים",
-   "status": "done",
-   "doneAt": "2026-11-16T15:25:39.472Z",
-   "list": null
-  },
-  {
-   "id": "mwiely9hrnf0n",
-   "extId": null,
-   "title": "סידור הגלריה של התמונות",
-   "status": "done",
-   "doneAt": "2026-11-16T15:40:29.711Z",
    "list": null
   },
   {
@@ -1920,9 +1905,9 @@
   }
  ],
  "stats": {
-  "open": 33,
+  "open": 34,
   "overdue": 0,
-  "stuck": 9,
+  "stuck": 13,
   "lists": [
    {
     "name": "רעיונות",
