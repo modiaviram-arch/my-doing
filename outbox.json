@@ -1,9 +1,40 @@
 {
- "generated": "2026-12-02T07:05:40.070Z",
+ "generated": "2026-12-03T06:07:17.779Z",
  "app": "0.34",
  "note": "נכתב על ידי My Doing בטלפון — קריאה בלבד עבור Claude",
- "since_last_sync": "2026-11-30T06:19:22.809Z",
- "events_since_last_sync": [],
+ "since_last_sync": "2026-12-02T07:05:44.906Z",
+ "events_since_last_sync": [
+  {
+   "ts": "2026-12-02T08:44:32.466Z",
+   "type": "added",
+   "id": "mx5vqpn2onvzi",
+   "device": "טלפון",
+   "extId": null,
+   "title": "לקחת את יואב ב 16:00 לשדה תעופה חיפה",
+   "list": null,
+   "date": "2026-12-02"
+  },
+  {
+   "ts": "2026-12-02T16:27:55.394Z",
+   "type": "added",
+   "id": "mx6camiojauuu",
+   "device": "טלפון",
+   "extId": null,
+   "title": "13:50 איסוף ראמן , מרבין",
+   "list": null,
+   "date": "2026-12-03"
+  },
+  {
+   "ts": "2026-12-02T16:28:17.909Z",
+   "type": "done",
+   "id": "mx6camiojauuu",
+   "device": "טלפון",
+   "extId": null,
+   "title": "13:50 איסוף ראמן , מרבין",
+   "list": null,
+   "date": "2026-12-03"
+  }
+ ],
  "recent_events": [
   {
    "ts": "2026-11-08T13:17:51.564Z",
@@ -1376,6 +1407,36 @@
    "date": "2026-11-28",
    "from": "2026-12-04",
    "to": "2026-11-28"
+  },
+  {
+   "ts": "2026-12-02T08:44:32.466Z",
+   "type": "added",
+   "id": "mx5vqpn2onvzi",
+   "device": "טלפון",
+   "extId": null,
+   "title": "לקחת את יואב ב 16:00 לשדה תעופה חיפה",
+   "list": null,
+   "date": "2026-12-02"
+  },
+  {
+   "ts": "2026-12-02T16:27:55.394Z",
+   "type": "added",
+   "id": "mx6camiojauuu",
+   "device": "טלפון",
+   "extId": null,
+   "title": "13:50 איסוף ראמן , מרבין",
+   "list": null,
+   "date": "2026-12-03"
+  },
+  {
+   "ts": "2026-12-02T16:28:17.909Z",
+   "type": "done",
+   "id": "mx6camiojauuu",
+   "device": "טלפון",
+   "extId": null,
+   "title": "13:50 איסוף ראמן , מרבין",
+   "list": null,
+   "date": "2026-12-03"
   }
  ],
  "open_tasks": [
@@ -1383,18 +1444,18 @@
    "id": "mw4xrlqwtt5xg",
    "extId": "tt-6ade36175a56b43b4e289e09",
    "title": "להתחיל לעשות תרגילי כח",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": null,
-   "rollovers": 26,
+   "rollovers": 27,
    "overdue": false
   },
   {
    "id": "mw4xrlqwtx2bd",
    "extId": "tt-6ade35ea5a56b43b4e289dfa",
    "title": "להוסיף שיעור פלדנקרייז מהאינטרנט",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": null,
-   "rollovers": 26,
+   "rollovers": 27,
    "overdue": false
   },
   {
@@ -1410,45 +1471,45 @@
    "id": "mw7p7i5mqieyg",
    "extId": "cl-garden-20261108-4",
    "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה (ערבית/רומית), 6 תרד",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "גינה",
-   "rollovers": 5,
+   "rollovers": 6,
    "overdue": false
   },
   {
    "id": "mw7p7i5qondot",
    "extId": "cl-nyc-20261108-6",
    "title": "ביטוח נסיעות לחו\"ל 15–30.12, לרחל ולי",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "נסיעות",
-   "rollovers": 11,
+   "rollovers": 12,
    "overdue": false
   },
   {
    "id": "mw7p7i5r5pm8i",
    "extId": "cl-nyc-20261108-8",
    "title": "ג׳אז בניו יורק – לבחור מתוך דוח המועדונים (מגיע 27.11) ולהזמין",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "נסיעות",
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mw7p7i5r9u9m7",
    "extId": "cl-nyc-20261108-7",
    "title": "לקנות מתנות לגל (7) ואדם (4) לנסיעה",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "נסיעות",
-   "rollovers": 7,
+   "rollovers": 8,
    "overdue": false
   },
   {
    "id": "mw7p7i5sna0kw",
    "extId": "cl-nyc-20261108-9",
    "title": "כרטיסים מתוזמנים מראש: 9/11 Memorial Museum (שלישי 22.12 בוקר), Frick, Neue Galerie (17.12)",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "נסיעות",
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
@@ -1482,54 +1543,54 @@
    "id": "mwmeszzleo9l2",
    "extId": null,
    "title": "לבדוק בחנות גוגל את ההתחייבויות בכל חשבונות הדואר שלי",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": null,
-   "rollovers": 13,
+   "rollovers": 14,
    "overdue": false
   },
   {
    "id": "mwrdvqaq1zsvw",
    "extId": "cl-garden-20261122-2",
    "title": "פסיפלורות (6.2, 6.3) – ברזל כלאטי וגיזום ניקוי",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "גינה",
-   "rollovers": 6,
+   "rollovers": 7,
    "overdue": false
   },
   {
    "id": "mwrdvqaqs5zxx",
    "extId": "cl-garden-20261122-3",
    "title": "מלכודות בירה לשבלולים – לרוקן ולמלא",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "גינה",
-   "rollovers": 5,
+   "rollovers": 6,
    "overdue": false
   },
   {
    "id": "mwrdvqar3c7q1",
    "extId": "cl-garden-20261122-5",
    "title": "אשכולית (2.1) – לפנות את דשא הנוי סביב הגזע",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "גינה",
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mwrdvqarga4nv",
    "extId": "cl-garden-20261122-4",
    "title": "ראש המערכת – ניקוי מסנן וצילום מסך הבקר",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "גינה",
-   "rollovers": 5,
+   "rollovers": 6,
    "overdue": false
   },
   {
    "id": "mwrdvqavvhjla",
    "extId": "cl-garden-20261122-9",
    "title": "לבנדר (5.2) – נשאר בפינה המכל",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": "גינה",
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
@@ -1671,30 +1732,31 @@
    "id": "mx05rt7apg9a1",
    "extId": "gm-1a21d9b5b38fa527",
    "title": "לפנות ל-BM Images (sales@bmimages.com) לבקשת תמונות ברזולוציה גבוהה של דיוקנאות פיום",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "list": null,
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mx5s7jc4ob2tr",
    "extId": "gm-1a22cb8ee2abd01b",
    "title": "לחדש ביטוח רכב – הביטוח הנוכחי בהראל מסתיים",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "list": null,
+   "rollovers": 2,
+   "overdue": false
+  },
+  {
+   "id": "mx5vqpn2onvzi",
+   "extId": null,
+   "title": "לקחת את יואב ב 16:00 לשדה תעופה חיפה",
+   "date": "2026-12-03",
    "list": null,
    "rollovers": 1,
    "overdue": false
   }
  ],
  "done_last_14_days": [
-  {
-   "id": "mw4zcw9f2gf9w",
-   "extId": null,
-   "title": "לבדוק לורד מפריז תוכניות בניין עיר",
-   "status": "done",
-   "doneAt": "2026-11-19T04:55:01.983Z",
-   "list": null
-  },
   {
    "id": "mw7p7i5ig0z9h",
    "extId": "claude-20261108-kurkum-harvest",
@@ -1760,14 +1822,6 @@
    "list": "גינה"
   },
   {
-   "id": "mwhu0ythm12dw",
-   "extId": null,
-   "title": "שיעור עם אפרת , באותה השעה כמו בשבוע שעבר",
-   "status": "done",
-   "doneAt": "2026-11-18T16:30:35.255Z",
-   "list": null
-  },
-  {
    "id": "mwi0sqnmcs07v",
    "extId": null,
    "title": "לאסוף תרופות",
@@ -1781,22 +1835,6 @@
    "title": "להוריד את התמונות מענן גוגל ולמיין אותן",
    "status": "done",
    "doneAt": "2026-11-19T16:09:49.469Z",
-   "list": null
-  },
-  {
-   "id": "mwmetr53yhfv8",
-   "extId": null,
-   "title": "לבדוק סוכן קלוד להוריד מידע תכנוני של ורד",
-   "status": "done",
-   "doneAt": "2026-11-19T04:55:39.794Z",
-   "list": null
-  },
-  {
-   "id": "mwmev3s19e7uq",
-   "extId": null,
-   "title": "לבנות סוכן שירשום אותי כל שבוע לשיעור בקאןנטרי",
-   "status": "done",
-   "doneAt": "2026-11-19T04:55:10.051Z",
    "list": null
   },
   {
@@ -1902,10 +1940,18 @@
    "status": "done",
    "doneAt": "2026-11-26T05:26:16.715Z",
    "list": null
+  },
+  {
+   "id": "mx6camiojauuu",
+   "extId": null,
+   "title": "13:50 איסוף ראמן , מרבין",
+   "status": "done",
+   "doneAt": "2026-12-02T16:28:12.900Z",
+   "list": null
   }
  ],
  "stats": {
-  "open": 34,
+  "open": 35,
   "overdue": 0,
   "stuck": 13,
   "lists": [
