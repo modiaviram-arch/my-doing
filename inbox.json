@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:52:47+02:00",
+ "generated": "2026-12-03T06:55:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -452,22 +452,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261202T090000Z",
-   "date": "2026-12-02",
-   "title": "פלדנקרייז",
-   "start": "11:00",
-   "end": "12:00",
-   "location": null
-  },
-  {
-   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261202T141000Z",
-   "date": "2026-12-02",
-   "title": "יואב – סיום",
-   "start": "16:10",
-   "end": "16:11",
-   "location": null
-  },
-  {
    "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261203T061500Z",
    "date": "2026-12-03",
    "title": "יואב – התחלה",
@@ -625,6 +609,22 @@
    "title": "יואב – סיום",
    "start": "11:55",
    "end": "11:56",
+   "location": null
+  },
+  {
+   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261216T090000Z",
+   "date": "2026-12-16",
+   "title": "פלדנקרייז",
+   "start": "11:00",
+   "end": "12:00",
+   "location": null
+  },
+  {
+   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261216T141000Z",
+   "date": "2026-12-16",
+   "title": "יואב – סיום",
+   "start": "16:10",
+   "end": "16:11",
    "location": null
   }
  ]
