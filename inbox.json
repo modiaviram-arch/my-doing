@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:55:00+02:00",
+ "generated": "2026-12-04T06:55:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -177,14 +177,6 @@
    "list": "trips",
    "source": "claude",
    "note": "תזכורת ב-3.1.2027. מועד אחרון לתשלום: 17.1.2027."
-  },
-  {
-   "id": "gm-1a1ee6c32286438c",
-   "title": "לאסוף חבילה מ-AliExpress ב-Parcel Home הרקפות, קריית טבעון",
-   "date": "2026-11-19",
-   "source": "delivery",
-   "note": "Parcel Home (Cainiao), 18.11.2026 – לאסוף תוך 2 ימי עסקים.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882195420059681676"
   },
   {
    "id": "gm-1a1eff299af540dd",
@@ -448,49 +440,17 @@
    "source": "email",
    "note": "ממייל של הראל ביטוח מ-30.11.2026 (התקבל אחרי ריצת הבוקר הקודמת).",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883291408742993947|msg-f:1883291408742993947"
+  },
+  {
+   "id": "gm-1a23f13a8070b2f2",
+   "title": "למלא את סקר PiLY ב-PledgeBox (פרטי הזמנה ומשלוח מ-Kickstarter)",
+   "date": "2026-12-04",
+   "source": "email",
+   "note": "מייל מ-PledgeBox (PiLY) מ-4.12.2026.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883614302736265970|msg-f:1883614302736265970"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261203T061500Z",
-   "date": "2026-12-03",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-cor6achk6tim4b9n6hh3ab9kclh3gb9pcgsj8b9lcphmaphhcpi6cc9o6k",
-   "date": "2026-12-03",
-   "title": "דלית",
-   "start": "10:10",
-   "end": "11:10",
-   "location": null
-  },
-  {
-   "id": "cal-cgr64eb26di3gb9l68q68b9k6komab9ocdj6ab9g6op36c9jcorj2e9p70",
-   "date": "2026-12-03",
-   "title": "משלוח ראמן",
-   "start": "13:50",
-   "end": "13:55",
-   "location": null
-  },
-  {
-   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261203T145500Z",
-   "date": "2026-12-03",
-   "title": "יואב – סיום",
-   "start": "16:55",
-   "end": "16:56",
-   "location": null
-  },
-  {
-   "id": "cal-6pi34p1pc9i36b9hcli38b9k65j64bb2c5gm6bb66cq3gcj26hh64dpg74",
-   "date": "2026-12-03",
-   "title": "קימיקו יומולדת לאהוב שלי",
-   "start": "19:00",
-   "end": "20:00",
-   "location": null
-  },
   {
    "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261204T061500Z",
    "date": "2026-12-04",
@@ -521,6 +481,14 @@
    "title": "תור לשירי ברעם רופאת שיניים",
    "start": "19:00",
    "end": "20:00",
+   "location": null
+  },
+  {
+   "id": "cal-6gqm4cpg6kpj2b9lcgrm8b9kc4q30b9ochhm6b9lckpj4pb3c5gjcc1p6s",
+   "date": "2026-12-07",
+   "title": "תור לפסיכולוגית של אורי, יעל",
+   "start": "16:30",
+   "end": "17:30",
    "location": null
   },
   {
@@ -625,6 +593,22 @@
    "title": "יואב – סיום",
    "start": "16:10",
    "end": "16:11",
+   "location": null
+  },
+  {
+   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261217T061500Z",
+   "date": "2026-12-17",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261217T145500Z",
+   "date": "2026-12-17",
+   "title": "יואב – סיום",
+   "start": "16:55",
+   "end": "16:56",
    "location": null
   }
  ]
