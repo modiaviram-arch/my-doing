@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:55:00+02:00",
+ "generated": "2026-12-04T14:00:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -448,6 +448,62 @@
    "source": "email",
    "note": "מייל מ-PledgeBox (PiLY) מ-4.12.2026.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883614302736265970|msg-f:1883614302736265970"
+  },
+  {
+   "id": "claude-20261204-sec-google",
+   "title": "החלפת סיסמת Google (modiaviram@gmail.com) – מהטלפון",
+   "date": "2026-12-04",
+   "source": "claude",
+   "note": "Gmail ← התמונה שלך ← Google Account ← Security ← Password. סיסמה חדשה שלא הייתה בשימוש, לשמור ב-NordPass בטלפון. אחר כך באותו מסך: 6 sessions on Windows ← לנתק (Sign out) את מחשבי ה-Windows. לא לבצע ממחשב המדיה."
+  },
+  {
+   "id": "claude-20261204-sec-bank",
+   "title": "בדיקת תנועות בבנק ובכרטיסי האשראי – מהטלפון",
+   "date": "2026-12-04",
+   "source": "claude",
+   "note": "להיכנס מהאפליקציות בטלפון ולוודא שאין תנועות שאינך מזהה. אם יש – להתקשר לבנק/לחברת האשראי. החלפת הסיסמאות עצמן – בימים הקרובים."
+  },
+  {
+   "id": "claude-20261204-sec-admin",
+   "title": "הודעה למנהל הרשת על הרוגלה במחשב המדיה + תיאום ESET",
+   "date": "2026-12-04",
+   "source": "claude",
+   "note": "לשלוח לו את Nuc_Home_Security_Incident_2026-12-04.pdf. לבקש: להתקין ולהפעיל את ESET Endpoint Security אחרי התקנת Windows, לפני שהמחשב חוזר לרשת; ולבדוק בקונסולה אם הזיהוי הופיע במחשבים אחרים."
+  },
+  {
+   "id": "claude-20261204-sec-microsoft",
+   "title": "החלפת סיסמת Microsoft (חשבון ה-Outlook שמחובר למחשב המדיה) – מהטלפון",
+   "date": "2026-12-05",
+   "source": "claude",
+   "note": "לוודא שאימות דו-שלבי פעיל. בהתקנה החדשה של מחשב המדיה נכנסים כבר עם הסיסמה החדשה."
+  },
+  {
+   "id": "claude-20261204-sec-usb",
+   "title": "modipc: בדיקה קצרה והכנת דיסק-און-קי להתקנת Windows 11",
+   "date": "2026-12-05",
+   "source": "claude",
+   "note": "קודם בדיקה: Win+R ← %APPDATA%\\Microsoft – לוודא שאין AutoIt3.exe או קובץ ‎.a3x; ובמנהל המשימות ← Startup apps – שאין שורות חשודות בלי יצרן. אם נקי: להוריד את Media Creation Tool מעמוד Download Windows 11 באתר Microsoft ולהכין דיסק-און-קי של 8GB ומעלה (יימחק כולו)."
+  },
+  {
+   "id": "claude-20261204-sec-install",
+   "title": "מחשב המדיה: לוודא שהפענוח הסתיים, ואז התקנה נקייה של Windows 11 Pro",
+   "date": "2026-12-05",
+   "source": "claude",
+   "note": "בחלון BitLocker Drive Encryption: ליד New Volume (D:) צריך להופיע BitLocker off. רק אז: לנתק פיזית את כונן E, לאתחל מהדיסק-און-קי (F10), Custom install, למחוק רק את המחיצות של הדיסק בגודל כ-476GB (כונן C). בדיסק של כ-1.8TB (כונן D) לא נוגעים. אם יש ספק – לצלם ל-Claude לפני שמוחקים. השלבים המלאים בקובץ הסיכום, שלב ג'."
+  },
+  {
+   "id": "claude-20261204-sec-nordpass",
+   "title": "NordPass: החלפת סיסמת האב וסיסמת חשבון Nord – מהטלפון",
+   "date": "2026-12-06",
+   "source": "claude",
+   "note": "שתי סיסמאות נפרדות: חשבון Nord (משותף ל-NordVPN) וסיסמת האב של הכספת. לוודא MFA פעיל ולנתק מכל המכשירים. אפשר בעזרת מנהל הרשת. אחר כך להחליף בהדרגה גם GitHub (כולל הטוקן של My Doing), Tailscale ושאר השירותים שנכנסת אליהם ממחשב המדיה."
+  },
+  {
+   "id": "claude-20261204-sec-after",
+   "title": "מחשב המדיה אחרי ההתקנה: ESET, סריקת כוננים D ו-E, שחזור Tailscale",
+   "date": "2026-12-06",
+   "source": "claude",
+   "note": "לחבר לרשת רק כשמנהל הרשת זמין להפעיל את ESET. סריקה מלאה של D, ואז לחבר את E ולסרוק גם אותו, לפני שפותחים את 'גיבוי לפני התקנה'. Tailscale: להסיר את nuc-home הישן, להתקין מחדש, משתמש Media חדש ושיתוף E לפי Tailscale_Guide. לא להפעיל Meshnet של NordVPN. בסוף: לעדכן עם Claude את המדריך למהדורה 4."
   }
  ],
  "calendar": [
