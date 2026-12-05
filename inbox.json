@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:00:00+02:00",
+ "generated": "2026-12-05T06:52:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -185,14 +185,6 @@
    "source": "email",
    "note": "מקור: Google Takeout, 18.11.2026.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882222248445952221"
-  },
-  {
-   "id": "gm-1a1f27fd87a0899b",
-   "title": "לקבל משלוח FedEx – צפוי מחר עד 18:00",
-   "date": "2026-11-20",
-   "source": "delivery",
-   "note": "מקור: FedEx Tracking, 19.11.2026.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882267139119810971|msg-f:1882267139119810971"
   },
   {
    "id": "cl-garden-20261122-1",
@@ -508,30 +500,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261204T061500Z",
-   "date": "2026-12-04",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20261204T112500Z",
-   "date": "2026-12-04",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
-   "id": "cal-gv55t9e2c1livmag832nmvp27g_20261204T145500Z",
-   "date": "2026-12-04",
-   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
-   "start": "16:55",
-   "end": "17:05",
-   "location": null
-  },
-  {
    "id": "cal-75ij0d3269h68bb4c8q30b9k74sm2bb1c4p30b9j70smadhh70qj4opl6g",
    "date": "2026-12-06",
    "title": "תור לשירי ברעם רופאת שיניים",
@@ -665,6 +633,30 @@
    "title": "יואב – סיום",
    "start": "16:55",
    "end": "16:56",
+   "location": null
+  },
+  {
+   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261218T061500Z",
+   "date": "2026-12-18",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20261218T112500Z",
+   "date": "2026-12-18",
+   "title": "יואב – סיום",
+   "start": "13:25",
+   "end": "13:26",
+   "location": null
+  },
+  {
+   "id": "cal-gv55t9e2c1livmag832nmvp27g_20261218T145500Z",
+   "date": "2026-12-18",
+   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
+   "start": "16:55",
+   "end": "17:05",
    "location": null
   }
  ]
