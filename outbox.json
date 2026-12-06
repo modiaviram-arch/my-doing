@@ -1,26 +1,16 @@
 {
- "generated": "2026-12-05T12:38:48.052Z",
+ "generated": "2026-12-06T17:05:15.253Z",
  "app": "0.34",
  "note": "נכתב על ידי My Doing בטלפון — קריאה בלבד עבור Claude",
- "since_last_sync": "2026-12-04T10:28:16.279Z",
+ "since_last_sync": "2026-12-05T12:38:53.120Z",
  "events_since_last_sync": [
   {
-   "ts": "2026-12-04T10:29:39.713Z",
+   "ts": "2026-12-05T20:45:32.549Z",
    "type": "added",
-   "id": "mx8udlogsm46j",
+   "id": "mxavthc3xwdyl",
    "device": "טלפון",
    "extId": null,
-   "title": "מבקש תזכורת בצילצול לרישום לפלנדרייז ב 16:55",
-   "list": null,
-   "date": "2026-12-04"
-  },
-  {
-   "ts": "2026-12-04T13:19:32.755Z",
-   "type": "done",
-   "id": "mx90flbprnfgk",
-   "device": "טלפון",
-   "extId": "claude-20261204-sec-microsoft",
-   "title": "החלפת סיסמת Microsoft (חשבון ה-Outlook שמחובר למחשב המדיה) – מהטלפון",
+   "title": "לסיים אפליקציה בית חכם",
    "list": null,
    "date": "2026-12-05"
   }
@@ -1447,6 +1437,16 @@
    "title": "החלפת סיסמת Microsoft (חשבון ה-Outlook שמחובר למחשב המדיה) – מהטלפון",
    "list": null,
    "date": "2026-12-05"
+  },
+  {
+   "ts": "2026-12-05T20:45:32.549Z",
+   "type": "added",
+   "id": "mxavthc3xwdyl",
+   "device": "טלפון",
+   "extId": null,
+   "title": "לסיים אפליקציה בית חכם",
+   "list": null,
+   "date": "2026-12-05"
   }
  ],
  "open_tasks": [
@@ -1454,18 +1454,18 @@
    "id": "mw4xrlqwtt5xg",
    "extId": "tt-6ade36175a56b43b4e289e09",
    "title": "להתחיל לעשות תרגילי כח",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 29,
+   "rollovers": 30,
    "overdue": false
   },
   {
    "id": "mw4xrlqwtx2bd",
    "extId": "tt-6ade35ea5a56b43b4e289dfa",
    "title": "להוסיף שיעור פלדנקרייז מהאינטרנט",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 29,
+   "rollovers": 30,
    "overdue": false
   },
   {
@@ -1481,45 +1481,45 @@
    "id": "mw7p7i5mqieyg",
    "extId": "cl-garden-20261108-4",
    "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה (ערבית/רומית), 6 תרד",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "גינה",
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
    "id": "mw7p7i5qondot",
    "extId": "cl-nyc-20261108-6",
    "title": "ביטוח נסיעות לחו\"ל 15–30.12, לרחל ולי",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "נסיעות",
-   "rollovers": 14,
+   "rollovers": 15,
    "overdue": false
   },
   {
    "id": "mw7p7i5r5pm8i",
    "extId": "cl-nyc-20261108-8",
    "title": "ג׳אז בניו יורק – לבחור מתוך דוח המועדונים (מגיע 27.11) ולהזמין",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "נסיעות",
-   "rollovers": 7,
+   "rollovers": 8,
    "overdue": false
   },
   {
    "id": "mw7p7i5r9u9m7",
    "extId": "cl-nyc-20261108-7",
    "title": "לקנות מתנות לגל (7) ואדם (4) לנסיעה",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "נסיעות",
-   "rollovers": 10,
+   "rollovers": 11,
    "overdue": false
   },
   {
    "id": "mw7p7i5sna0kw",
    "extId": "cl-nyc-20261108-9",
    "title": "כרטיסים מתוזמנים מראש: 9/11 Memorial Museum (שלישי 22.12 בוקר), Frick, Neue Galerie (17.12)",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "נסיעות",
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
@@ -1553,54 +1553,54 @@
    "id": "mwmeszzleo9l2",
    "extId": null,
    "title": "לבדוק בחנות גוגל את ההתחייבויות בכל חשבונות הדואר שלי",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 16,
+   "rollovers": 17,
    "overdue": false
   },
   {
    "id": "mwrdvqaq1zsvw",
    "extId": "cl-garden-20261122-2",
    "title": "פסיפלורות (6.2, 6.3) – ברזל כלאטי וגיזום ניקוי",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "גינה",
-   "rollovers": 9,
+   "rollovers": 10,
    "overdue": false
   },
   {
    "id": "mwrdvqaqs5zxx",
    "extId": "cl-garden-20261122-3",
    "title": "מלכודות בירה לשבלולים – לרוקן ולמלא",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "גינה",
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
    "id": "mwrdvqar3c7q1",
    "extId": "cl-garden-20261122-5",
    "title": "אשכולית (2.1) – לפנות את דשא הנוי סביב הגזע",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "גינה",
-   "rollovers": 7,
+   "rollovers": 8,
    "overdue": false
   },
   {
    "id": "mwrdvqarga4nv",
    "extId": "cl-garden-20261122-4",
    "title": "ראש המערכת – ניקוי מסנן וצילום מסך הבקר",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "גינה",
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
    "id": "mwrdvqavvhjla",
    "extId": "cl-garden-20261122-9",
    "title": "לבנדר (5.2) – נשאר בפינה המכל",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": "גינה",
-   "rollovers": 7,
+   "rollovers": 8,
    "overdue": false
   },
   {
@@ -1742,90 +1742,90 @@
    "id": "mx05rt7apg9a1",
    "extId": "gm-1a21d9b5b38fa527",
    "title": "לפנות ל-BM Images (sales@bmimages.com) לבקשת תמונות ברזולוציה גבוהה של דיוקנאות פיום",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 7,
+   "rollovers": 8,
    "overdue": false
   },
   {
    "id": "mx5s7jc4ob2tr",
    "extId": "gm-1a22cb8ee2abd01b",
    "title": "לחדש ביטוח רכב – הביטוח הנוכחי בהראל מסתיים",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mx5vqpn2onvzi",
    "extId": null,
    "title": "לקחת את יואב ב 16:00 לשדה תעופה חיפה",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 3,
+   "rollovers": 4,
    "overdue": false
   },
   {
    "id": "mx8ubop2udnua",
    "extId": "gm-1a23f13a8070b2f2",
    "title": "למלא את סקר PiLY ב-PledgeBox (פרטי הזמנה ומשלוח מ-Kickstarter)",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx8udlogsm46j",
    "extId": null,
    "title": "מבקש תזכורת בצילצול לרישום לפלנדרייז ב 16:55",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx90flbiymhog",
    "extId": "claude-20261204-sec-google",
    "title": "החלפת סיסמת Google (modiaviram@gmail.com) – מהטלפון",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx90flbnd2otw",
    "extId": "claude-20261204-sec-bank",
    "title": "בדיקת תנועות בבנק ובכרטיסי האשראי – מהטלפון",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx90flbohmctu",
    "extId": "claude-20261204-sec-admin",
    "title": "הודעה למנהל הרשת על הרוגלה במחשב המדיה + תיאום ESET",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx90flbqdhnpa",
    "extId": "claude-20261204-sec-usb",
    "title": "modipc: בדיקה קצרה והכנת דיסק-און-קי להתקנת Windows 11",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
    "id": "mx90flbr1tqoz",
    "extId": "claude-20261204-sec-install",
    "title": "מחשב המדיה: לוודא שהפענוח הסתיים, ואז התקנה נקייה של Windows 11 Pro",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "list": null,
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
@@ -1845,17 +1845,18 @@
    "list": null,
    "rollovers": 0,
    "overdue": false
+  },
+  {
+   "id": "mxavthc3xwdyl",
+   "extId": null,
+   "title": "לסיים אפליקציה בית חכם",
+   "date": "2026-12-06",
+   "list": null,
+   "rollovers": 1,
+   "overdue": false
   }
  ],
  "done_last_14_days": [
-  {
-   "id": "mw7p7i5ig0z9h",
-   "extId": "claude-20261108-kurkum-harvest",
-   "title": "מכל 4.1 – שליפת הכורכום",
-   "status": "done",
-   "doneAt": "2026-11-22T10:53:02.825Z",
-   "list": null
-  },
   {
    "id": "mw7p7i5juh0zu",
    "extId": "claude-20261108-kurkum-plant",
@@ -1881,22 +1882,6 @@
    "list": "גינה"
   },
   {
-   "id": "mw7p7i5lt649u",
-   "extId": "cl-garden-20261108-1",
-   "title": "כורכום (מכל 4.1) – לשלוף את קני השורש",
-   "status": "done",
-   "doneAt": "2026-11-22T10:53:22.880Z",
-   "list": "גינה"
-  },
-  {
-   "id": "mw7p7i5mro5az",
-   "extId": "cl-garden-20261108-3",
-   "title": "מכל 4.1 – רענון מצע אחרי הכורכום",
-   "status": "done",
-   "doneAt": "2026-11-22T10:53:26.461Z",
-   "list": "גינה"
-  },
-  {
    "id": "mw7p7i5oxf2t3",
    "extId": "cl-garden-20261108-6",
    "title": "לדווח לקלוד: שליפת הכורכום ושתילת 4.1 בוצעו – לעדכון ספר הגינה",
@@ -1911,14 +1896,6 @@
    "status": "done",
    "doneAt": "2026-11-24T07:29:48.368Z",
    "list": null
-  },
-  {
-   "id": "mwrdvqaoryqxw",
-   "extId": "cl-garden-20261122-1",
-   "title": "סלק (4.2) – דילול שני ל-8–10 ס\"מ",
-   "status": "done",
-   "doneAt": "2026-11-22T10:53:49.100Z",
-   "list": "גינה"
   },
   {
    "id": "mwrdvqau4p5im",
@@ -2002,7 +1979,7 @@
   }
  ],
  "stats": {
-  "open": 44,
+  "open": 45,
   "overdue": 0,
   "stuck": 16,
   "lists": [
