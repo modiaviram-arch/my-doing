@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:52:00+02:00",
+ "generated": "2026-12-07T06:52:15+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -496,17 +496,17 @@
    "date": "2026-12-06",
    "source": "claude",
    "note": "לחבר לרשת רק כשמנהל הרשת זמין להפעיל את ESET. סריקה מלאה של D, ואז לחבר את E ולסרוק גם אותו, לפני שפותחים את 'גיבוי לפני התקנה'. Tailscale: להסיר את nuc-home הישן, להתקין מחדש, משתמש Media חדש ושיתוף E לפי Tailscale_Guide. לא להפעיל Meshnet של NordVPN. בסוף: לעדכן עם Claude את המדריך למהדורה 4."
+  },
+  {
+   "id": "gm-1a24c91903601d0f",
+   "title": "לחדש את טוקן הגישה של GitHub (my-doing) – פג תוקף בעוד שבוע",
+   "date": "2026-12-12",
+   "source": "email",
+   "note": "התראה מ-GitHub, 6.12.2026 – הטוקן 'my-doing' פג בעוד 7 ימים.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883851653415705871"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-75ij0d3269h68bb4c8q30b9k74sm2bb1c4p30b9j70smadhh70qj4opl6g",
-   "date": "2026-12-06",
-   "title": "תור לשירי ברעם רופאת שיניים",
-   "start": "19:00",
-   "end": "20:00",
-   "location": null
-  },
   {
    "id": "cal-6gqm4cpg6kpj2b9lcgrm8b9kc4q30b9ochhm6b9lckpj4pb3c5gjcc1p6s",
    "date": "2026-12-07",
@@ -519,8 +519,8 @@
    "id": "cal-6oo64ob170p66bb4chgm2b9kc8r32b9pcoq38b9lc4s3ccpm6lgj8chmc8",
    "date": "2026-12-08",
    "title": "גסטרוסקופיה אסותא",
-   "start": "11:00",
-   "end": "12:00",
+   "start": "09:10",
+   "end": "10:10",
    "location": null
   },
   {
@@ -657,6 +657,22 @@
    "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
    "start": "16:55",
    "end": "17:05",
+   "location": null
+  },
+  {
+   "id": "cal-25cviemqqs20m3venhj5kof0ss_20261220T061500Z",
+   "date": "2026-12-20",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20261220T094000Z",
+   "date": "2026-12-20",
+   "title": "יואב – סיום",
+   "start": "11:40",
+   "end": "11:41",
    "location": null
   }
  ]
