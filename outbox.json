@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-06T17:05:15.253Z",
+ "generated": "2026-12-07T20:59:41.341Z",
  "app": "0.34",
  "note": "נכתב על ידי My Doing בטלפון — קריאה בלבד עבור Claude",
- "since_last_sync": "2026-12-05T12:38:53.120Z",
+ "since_last_sync": "2026-12-06T17:05:40.188Z",
  "events_since_last_sync": [
   {
-   "ts": "2026-12-05T20:45:32.549Z",
+   "ts": "2026-12-07T09:23:04.988Z",
    "type": "added",
-   "id": "mxavthc3xwdyl",
+   "id": "mxd2bjbvmh17k",
    "device": "טלפון",
    "extId": null,
-   "title": "לסיים אפליקציה בית חכם",
+   "title": "להעביר לרוני לחשבון בברלין 26 k אירו",
    "list": null,
-   "date": "2026-12-05"
+   "date": "2026-12-07"
   }
  ],
  "recent_events": [
@@ -1447,6 +1447,26 @@
    "title": "לסיים אפליקציה בית חכם",
    "list": null,
    "date": "2026-12-05"
+  },
+  {
+   "ts": "2026-12-06T17:05:36.756Z",
+   "type": "added",
+   "id": "mxc3ei27oof7j",
+   "device": "טלפון",
+   "extId": null,
+   "title": "באטריס ב 18:00",
+   "list": null,
+   "date": "2026-12-07"
+  },
+  {
+   "ts": "2026-12-07T09:23:04.988Z",
+   "type": "added",
+   "id": "mxd2bjbvmh17k",
+   "device": "טלפון",
+   "extId": null,
+   "title": "להעביר לרוני לחשבון בברלין 26 k אירו",
+   "list": null,
+   "date": "2026-12-07"
   }
  ],
  "open_tasks": [
@@ -1454,18 +1474,18 @@
    "id": "mw4xrlqwtt5xg",
    "extId": "tt-6ade36175a56b43b4e289e09",
    "title": "להתחיל לעשות תרגילי כח",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 30,
+   "rollovers": 31,
    "overdue": false
   },
   {
    "id": "mw4xrlqwtx2bd",
    "extId": "tt-6ade35ea5a56b43b4e289dfa",
    "title": "להוסיף שיעור פלדנקרייז מהאינטרנט",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 30,
+   "rollovers": 31,
    "overdue": false
   },
   {
@@ -1481,45 +1501,45 @@
    "id": "mw7p7i5mqieyg",
    "extId": "cl-garden-20261108-4",
    "title": "לקנות שתילים למכל 4.1: 4 מנגולד, 6–8 חסה (ערבית/רומית), 6 תרד",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 9,
+   "rollovers": 10,
    "overdue": false
   },
   {
    "id": "mw7p7i5qondot",
    "extId": "cl-nyc-20261108-6",
    "title": "ביטוח נסיעות לחו\"ל 15–30.12, לרחל ולי",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "נסיעות",
-   "rollovers": 15,
+   "rollovers": 16,
    "overdue": false
   },
   {
    "id": "mw7p7i5r5pm8i",
    "extId": "cl-nyc-20261108-8",
    "title": "ג׳אז בניו יורק – לבחור מתוך דוח המועדונים (מגיע 27.11) ולהזמין",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "נסיעות",
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
    "id": "mw7p7i5r9u9m7",
    "extId": "cl-nyc-20261108-7",
    "title": "לקנות מתנות לגל (7) ואדם (4) לנסיעה",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "נסיעות",
-   "rollovers": 11,
+   "rollovers": 12,
    "overdue": false
   },
   {
    "id": "mw7p7i5sna0kw",
    "extId": "cl-nyc-20261108-9",
    "title": "כרטיסים מתוזמנים מראש: 9/11 Memorial Museum (שלישי 22.12 בוקר), Frick, Neue Galerie (17.12)",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "נסיעות",
-   "rollovers": 5,
+   "rollovers": 6,
    "overdue": false
   },
   {
@@ -1553,54 +1573,54 @@
    "id": "mwmeszzleo9l2",
    "extId": null,
    "title": "לבדוק בחנות גוגל את ההתחייבויות בכל חשבונות הדואר שלי",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 17,
+   "rollovers": 18,
    "overdue": false
   },
   {
    "id": "mwrdvqaq1zsvw",
    "extId": "cl-garden-20261122-2",
    "title": "פסיפלורות (6.2, 6.3) – ברזל כלאטי וגיזום ניקוי",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 10,
+   "rollovers": 11,
    "overdue": false
   },
   {
    "id": "mwrdvqaqs5zxx",
    "extId": "cl-garden-20261122-3",
    "title": "מלכודות בירה לשבלולים – לרוקן ולמלא",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 9,
+   "rollovers": 10,
    "overdue": false
   },
   {
    "id": "mwrdvqar3c7q1",
    "extId": "cl-garden-20261122-5",
    "title": "אשכולית (2.1) – לפנות את דשא הנוי סביב הגזע",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
    "id": "mwrdvqarga4nv",
    "extId": "cl-garden-20261122-4",
    "title": "ראש המערכת – ניקוי מסנן וצילום מסך הבקר",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 9,
+   "rollovers": 10,
    "overdue": false
   },
   {
    "id": "mwrdvqavvhjla",
    "extId": "cl-garden-20261122-9",
    "title": "לבנדר (5.2) – נשאר בפינה המכל",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
@@ -1625,9 +1645,9 @@
    "id": "mwrdvqawxyn08",
    "extId": "cl-garden-20261122-10",
    "title": "תות (3.2) – מדידת EC ולחות במצע",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": "גינה",
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
@@ -1742,117 +1762,144 @@
    "id": "mx05rt7apg9a1",
    "extId": "gm-1a21d9b5b38fa527",
    "title": "לפנות ל-BM Images (sales@bmimages.com) לבקשת תמונות ברזולוציה גבוהה של דיוקנאות פיום",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 8,
+   "rollovers": 9,
    "overdue": false
   },
   {
    "id": "mx5s7jc4ob2tr",
    "extId": "gm-1a22cb8ee2abd01b",
    "title": "לחדש ביטוח רכב – הביטוח הנוכחי בהראל מסתיים",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 5,
+   "rollovers": 6,
    "overdue": false
   },
   {
    "id": "mx5vqpn2onvzi",
    "extId": null,
    "title": "לקחת את יואב ב 16:00 לשדה תעופה חיפה",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 4,
+   "rollovers": 5,
    "overdue": false
   },
   {
    "id": "mx8ubop2udnua",
    "extId": "gm-1a23f13a8070b2f2",
    "title": "למלא את סקר PiLY ב-PledgeBox (פרטי הזמנה ומשלוח מ-Kickstarter)",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 2,
+   "rollovers": 3,
    "overdue": false
   },
   {
    "id": "mx8udlogsm46j",
    "extId": null,
    "title": "מבקש תזכורת בצילצול לרישום לפלנדרייז ב 16:55",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 2,
+   "rollovers": 3,
    "overdue": false
   },
   {
    "id": "mx90flbiymhog",
    "extId": "claude-20261204-sec-google",
    "title": "החלפת סיסמת Google (modiaviram@gmail.com) – מהטלפון",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 2,
+   "rollovers": 3,
    "overdue": false
   },
   {
    "id": "mx90flbnd2otw",
    "extId": "claude-20261204-sec-bank",
    "title": "בדיקת תנועות בבנק ובכרטיסי האשראי – מהטלפון",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 2,
+   "rollovers": 3,
    "overdue": false
   },
   {
    "id": "mx90flbohmctu",
    "extId": "claude-20261204-sec-admin",
    "title": "הודעה למנהל הרשת על הרוגלה במחשב המדיה + תיאום ESET",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 2,
+   "rollovers": 3,
    "overdue": false
   },
   {
    "id": "mx90flbqdhnpa",
    "extId": "claude-20261204-sec-usb",
    "title": "modipc: בדיקה קצרה והכנת דיסק-און-קי להתקנת Windows 11",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx90flbr1tqoz",
    "extId": "claude-20261204-sec-install",
    "title": "מחשב המדיה: לוודא שהפענוח הסתיים, ואז התקנה נקייה של Windows 11 Pro",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
    "overdue": false
   },
   {
    "id": "mx90flbr4576w",
    "extId": "claude-20261204-sec-nordpass",
    "title": "NordPass: החלפת סיסמת האב וסיסמת חשבון Nord – מהטלפון",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
    "id": "mx90flbtkg1vg",
    "extId": "claude-20261204-sec-after",
    "title": "מחשב המדיה אחרי ההתקנה: ESET, סריקת כוננים D ו-E, שחזור Tailscale",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 0,
+   "rollovers": 1,
    "overdue": false
   },
   {
    "id": "mxavthc3xwdyl",
    "extId": null,
    "title": "לסיים אפליקציה בית חכם",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "list": null,
-   "rollovers": 1,
+   "rollovers": 2,
+   "overdue": false
+  },
+  {
+   "id": "mxc3ei27oof7j",
+   "extId": null,
+   "title": "באטריס ב 18:00",
+   "date": "2026-12-07",
+   "list": null,
+   "rollovers": 0,
+   "overdue": false
+  },
+  {
+   "id": "mxd2aqt229rdq",
+   "extId": "gm-1a24c91903601d0f",
+   "title": "לחדש את טוקן הגישה של GitHub (my-doing) – פג תוקף בעוד שבוע",
+   "date": "2026-12-12",
+   "list": null,
+   "rollovers": 0,
+   "overdue": false
+  },
+  {
+   "id": "mxd2bjbvmh17k",
+   "extId": null,
+   "title": "להעביר לרוני לחשבון בברלין 26 k אירו",
+   "date": "2026-12-07",
+   "list": null,
+   "rollovers": 0,
    "overdue": false
   }
  ],
@@ -1979,9 +2026,9 @@
   }
  ],
  "stats": {
-  "open": 45,
+  "open": 48,
   "overdue": 0,
-  "stuck": 16,
+  "stuck": 21,
   "lists": [
    {
     "name": "רעיונות",
