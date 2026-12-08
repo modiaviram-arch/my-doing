@@ -613,6 +613,9 @@ async function pullInbox(){
     const res=await fetch('inbox.json?ts='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);
     const data=await res.json();
     const imported=importedSet;let n=0,dups=0;
+    /* 0.35: Claude can retire inbox tasks it is replacing — data.retire lists extIds; still-open ones go to the recycle bin, once (restoring from the bin sticks) */
+    let ret=0;for(const rid of (data.retire||[])){const k='retire:'+rid;if(imported.has(k))continue;imported.add(k);imported.add(rid);
+      for(const x of items.filter(x=>x.extId===rid&&x.status==='open')){x.status='trash';x.deletedAt=Date.now();await save(x);ret++;}}
     for(const t of (data.tasks||[])){
       if(!t.id||imported.has(t.id))continue;
       if(items.some(x=>x.extId===t.id)){imported.add(t.id);continue;} // 0.19: already received via another device
@@ -624,7 +627,7 @@ async function pullInbox(){
     }
     await DB.kset('imported',[...imported]);await DB.kset('lastInboxErr','');
     if(data.calendar){await DB.kset('calendar',data.calendar);await DB.kset('calendarAt',data.generated||Date.now());}
-    if(n||dups)toast('✓ נקלטו '+n+' פריטים חדשים'+(dups?' · דולגו '+dups+' כפולים':''));
+    if(n||dups||ret)toast('✓ נקלטו '+n+' פריטים חדשים'+(dups?' · דולגו '+dups+' כפולים':'')+(ret?' · '+ret+' משימות שהוחלפו עברו לסל':''));
   }catch(e){if(navigator.onLine){const m=(e&&e.message)||String(e);try{await DB.kset('lastInboxErr',m);}catch(_){}syncLog('קליטה מ-Claude נכשלה: '+m);updateStatus();}}
 }
 
@@ -892,6 +895,7 @@ function goBack(){if(history.state&&history.state.sub){history.back();}else{more
 window.addEventListener('popstate',()=>{if(moreSub){moreSub=null;render();}});
 const settingsOpen=(()=>{try{return Object.assign({gen:true,ai:false,gh:false,dev:false,adv:false},JSON.parse(localStorage.getItem('settingsOpen')||'{}'));}catch(e){return {gen:true,ai:false,gh:false,dev:false,adv:false};}})();
 function openWhatsNew(){openSheet(`<h3>✨ מה חדש</h3><div class="small" style="line-height:1.6">
+<b>0.35</b> — Claude יכול להחליף משימות ששלח: משימות פתוחות שהוחלפו עוברות לסל (אפשר לשחזר משם).<br>
 <b>0.34</b> — לשונית "יומן" הוסרה מהסרגל התחתון; היומן (מה בוצע) נמצא עכשיו ב"עוד", ליד הסל.<br>
 <b>0.31</b> — הודעות אחידות (ירוק ✓ / אדום ⚠ + "נסה שוב"); "בטל" לדחייה, העברה ושחזור; הצעת כפילות בתוך הטופס; טופס לא נסגר כששמירה נכשלת; אחרי חזרת רשת נשלח לבד; פעולות סנכרון בתור; כשל קליטה מ-Claude מדווח בשורת המצב.<br>
 <b>0.30</b> — "עוד" בחמישה מסכים + אודות; "חזרה" מסך אחד (גם בכפתור של הטלפון); בלי דוגמאות בשדות.<br>
@@ -1677,7 +1681,7 @@ function handleShare(){
 }
 
 /* ===================== Update check ===================== */
-const APP_VER='0.34';
+const APP_VER='0.35';
 async function checkUpdate(manual){
   try{const r=await fetch('version.txt?ts='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
     if(/^\d+(\.\d+)*$/.test(v)&&v!==APP_VER){toast('יש גרסה חדשה ('+v+')','עדכן עכשיו',async()=>{if('serviceWorker' in navigator){const regs=await navigator.serviceWorker.getRegistrations();for(const g of regs)await g.unregister();}if(window.caches){for(const k of await caches.keys())await caches.delete(k);}location.replace(location.pathname+'?u='+Date.now());});}
