@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:53:39+02:00",
+ "generated": "2026-12-09T06:55:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -281,14 +281,6 @@
    "source": "delivery",
    "note": "מקור: Buzzr/ZIG-ZAG, 23.11.2026 (שתי הודעות) – מומלץ לאסוף תוך 48 שעות; לכל חבילה קוד איסוף נפרד במייל. עדכון 25.11: הודעה נוספת – חבילה הגיעה לנקודה — מומלץ לאסוף עד 27.11.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882661679168958894"
-  },
-  {
-   "id": "gm-1a20b5c9e2d7ddf0",
-   "title": "לאשר ל-GPD את פרטי המשלוח להזמנת Pocket 4 מ-Indiegogo",
-   "date": "2026-11-24",
-   "source": "email",
-   "note": "מקור: GPD (kendyz@gpd.hk), 24.11.2026",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882704522939719152"
   },
   {
    "id": "gm-1a21d9b5b38fa527",
@@ -701,22 +693,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-6oo64ob170p66bb4chgm2b9kc8r32b9pcoq38b9lc4s3ccpm6lgj8chmc8",
-   "date": "2026-12-08",
-   "title": "גסטרוסקופיה אסותא",
-   "start": "09:10",
-   "end": "10:10",
-   "location": null
-  },
-  {
-   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20261208T095500Z",
-   "date": "2026-12-08",
-   "title": "יואב – סיום",
-   "start": "11:55",
-   "end": "11:56",
-   "location": null
-  },
-  {
    "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261209T090000Z",
    "date": "2026-12-09",
    "title": "פלדנקרייז",
@@ -813,6 +789,14 @@
    "location": null
   },
   {
+   "id": "cal-6co6cdph6gpj2b9kc5i32b9kc4s32bb16som6b9g74r3ie1n6lj62d9g6c",
+   "date": "2026-12-17",
+   "title": "תספורת",
+   "start": "10:00",
+   "end": "11:00",
+   "location": "127 E 59th St, New York"
+  },
+  {
    "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261217T145500Z",
    "date": "2026-12-17",
    "title": "יואב – סיום",
@@ -874,6 +858,22 @@
    "title": "יואב – סיום",
    "start": "13:25",
    "end": "13:26",
+   "location": null
+  },
+  {
+   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261222T053000Z",
+   "date": "2026-12-22",
+   "title": "יואב – התחלה",
+   "start": "07:30",
+   "end": "07:31",
+   "location": null
+  },
+  {
+   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20261222T095500Z",
+   "date": "2026-12-22",
+   "title": "יואב – סיום",
+   "start": "11:55",
+   "end": "11:56",
    "location": null
   }
  ],
