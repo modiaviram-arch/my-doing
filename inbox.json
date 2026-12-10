@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:55:00+02:00",
+ "generated": "2026-12-10T06:52:33+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -172,14 +172,6 @@
    "note": "תזכורת ב-3.1.2027. מועד אחרון לתשלום: 17.1.2027."
   },
   {
-   "id": "gm-1a1eff299af540dd",
-   "title": "להוריד את ארכיון נתוני Google (Takeout) – זמין עד 25.11",
-   "date": "2026-11-25",
-   "source": "email",
-   "note": "מקור: Google Takeout, 18.11.2026.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882222248445952221"
-  },
-  {
    "id": "cl-garden-20261122-1",
    "title": "סלק (4.2) – דילול שני ל-8–10 ס\"מ",
    "date": "2026-11-23",
@@ -273,14 +265,6 @@
    "list": "garden",
    "source": "claude",
    "note": "פברואר–מרץ, רק אחרי שחלפה סכנת הקרה ולפני הלבלוב. לפתוח את מרכז העץ; חוטרים וענפים יבשים. האשכולית – רק באפריל–מאי, אחרי הקטיף."
-  },
-  {
-   "id": "gm-1a208ed28b1b31ae",
-   "title": "לאסוף 2 חבילות (FedEx + חבילה מחו\"ל) מ-ZIG-ZAG בפט סייף, זייד אלכסנדר 7, קריית טבעון",
-   "date": "2026-11-25",
-   "source": "delivery",
-   "note": "מקור: Buzzr/ZIG-ZAG, 23.11.2026 (שתי הודעות) – מומלץ לאסוף תוך 48 שעות; לכל חבילה קוד איסוף נפרד במייל. עדכון 25.11: הודעה נוספת – חבילה הגיעה לנקודה — מומלץ לאסוף עד 27.11.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882661679168958894"
   },
   {
    "id": "gm-1a21d9b5b38fa527",
@@ -689,17 +673,17 @@
    "list": "garden",
    "source": "claude",
    "note": "לפני הגיזום (תאנה 4.1, רימון 9.1, תות 16.1): לצלם כל עץ משניים–שלושה כיוונים, כשכל העץ בתמונה, על רקע שמיים או קיר בהיר, ועוד תקריב על נקודות ההסתעפות. קלוד יחזיר את הצילומים עם סימון מקומות החיתוך. תות: רק אחרי שהעלים נשרו; אם עדיין בעלווה – לדחות את הצילום והגיזום שלו."
+  },
+  {
+   "id": "gm-1a25b848735a388b",
+   "title": "לאסוף 2 חבילות מ-ZIG-ZAG בפט סייף קריית טבעון (זייד אלכסנדר 7)",
+   "date": "2026-12-11",
+   "source": "delivery",
+   "note": "הודעות הגעה מ-ZIG-ZAG (Buzzr) מ-9.12.2026; מומלץ לאסוף תוך 48 שעות.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884114640436869259"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261209T090000Z",
-   "date": "2026-12-09",
-   "title": "פלדנקרייז",
-   "start": "11:00",
-   "end": "12:00",
-   "location": null
-  },
   {
    "id": "cal-gv55t9e2c1livmag832nmvp27g_20261211T145500Z",
    "date": "2026-12-11",
@@ -794,7 +778,7 @@
    "title": "תספורת",
    "start": "10:00",
    "end": "11:00",
-   "location": "127 E 59th St, New York"
+   "location": "127 E 59th St 2nd Fl. Suite #37"
   },
   {
    "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261217T145500Z",
@@ -874,6 +858,30 @@
    "title": "יואב – סיום",
    "start": "11:55",
    "end": "11:56",
+   "location": null
+  },
+  {
+   "id": "cal-qfs2dgsc7kfbps1s59g9ivdfn8",
+   "date": "2026-12-23",
+   "title": "🎭 The Rocky Horror Show",
+   "start": "02:00",
+   "end": "04:30",
+   "location": "Studio 54, New York"
+  },
+  {
+   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261223T090000Z",
+   "date": "2026-12-23",
+   "title": "פלדנקרייז",
+   "start": "11:00",
+   "end": "12:00",
+   "location": null
+  },
+  {
+   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261223T141000Z",
+   "date": "2026-12-23",
+   "title": "יואב – סיום",
+   "start": "16:10",
+   "end": "16:11",
    "location": null
   }
  ],
