@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T06:52:33+02:00",
+ "generated": "2026-12-11T06:52:20+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -882,6 +882,30 @@
    "title": "יואב – סיום",
    "start": "16:10",
    "end": "16:11",
+   "location": null
+  },
+  {
+   "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
+   "date": "2026-12-24",
+   "title": "אלוני",
+   "start": "08:00",
+   "end": "09:00",
+   "location": null
+  },
+  {
+   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261224T061500Z",
+   "date": "2026-12-24",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261224T145500Z",
+   "date": "2026-12-24",
+   "title": "יואב – סיום",
+   "start": "16:55",
+   "end": "16:56",
    "location": null
   }
  ],
