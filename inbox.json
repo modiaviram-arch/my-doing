@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:52:20+02:00",
+ "generated": "2026-12-12T06:52:14+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -685,14 +685,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-gv55t9e2c1livmag832nmvp27g_20261211T145500Z",
-   "date": "2026-12-11",
-   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
-   "start": "16:55",
-   "end": "17:05",
-   "location": null
-  },
-  {
    "id": "cal-25cviemqqs20m3venhj5kof0ss_20261213T061500Z",
    "date": "2026-12-13",
    "title": "יואב – התחלה",
@@ -706,6 +698,14 @@
    "title": "יואב – סיום",
    "start": "11:40",
    "end": "11:41",
+   "location": null
+  },
+  {
+   "id": "cal-6srjcopo61ijeb9ic4rm2b9k71im8bb2coqjgbb570s68p9k69gj6c9n6k",
+   "date": "2026-12-13",
+   "title": "⏰ שיעור פלדנקרייז בקאנטרי קלאב עם אפרת",
+   "start": "17:00",
+   "end": "18:00",
    "location": null
   },
   {
@@ -778,7 +778,7 @@
    "title": "תספורת",
    "start": "10:00",
    "end": "11:00",
-   "location": "127 E 59th St 2nd Fl. Suite #37"
+   "location": "127 E 59th St, New York"
   },
   {
    "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261217T145500Z",
@@ -906,6 +906,30 @@
    "title": "יואב – סיום",
    "start": "16:55",
    "end": "16:56",
+   "location": null
+  },
+  {
+   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261225T061500Z",
+   "date": "2026-12-25",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20261225T112500Z",
+   "date": "2026-12-25",
+   "title": "יואב – סיום",
+   "start": "13:25",
+   "end": "13:26",
+   "location": null
+  },
+  {
+   "id": "cal-gv55t9e2c1livmag832nmvp27g_20261225T145500Z",
+   "date": "2026-12-25",
+   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
+   "start": "16:55",
+   "end": "17:05",
    "location": null
   }
  ],
