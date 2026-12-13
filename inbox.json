@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:52:14+02:00",
+ "generated": "2026-12-13T06:52:18+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -265,14 +265,6 @@
    "list": "garden",
    "source": "claude",
    "note": "פברואר–מרץ, רק אחרי שחלפה סכנת הקרה ולפני הלבלוב. לפתוח את מרכז העץ; חוטרים וענפים יבשים. האשכולית – רק באפריל–מאי, אחרי הקטיף."
-  },
-  {
-   "id": "gm-1a21d9b5b38fa527",
-   "title": "לפנות ל-BM Images (sales@bmimages.com) לבקשת תמונות ברזולוציה גבוהה של דיוקנאות פיום",
-   "date": "2026-11-28",
-   "source": "email",
-   "note": "מקור: British Museum (ESstudyroom), 27.11.2026 – תשובה לבקשת הגישה למחקר.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882902554223869283|msg-f:1883025493642421543"
   },
   {
    "id": "gm-1a22cb8ee2abd01b",
@@ -681,6 +673,14 @@
    "source": "delivery",
    "note": "הודעות הגעה מ-ZIG-ZAG (Buzzr) מ-9.12.2026; מומלץ לאסוף תוך 48 שעות.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884114640436869259"
+  },
+  {
+   "id": "gm-1a26d83f18428616",
+   "title": "לבדוק התראת אבטחה בחשבון Microsoft – להיכנס ישירות לאתר, לא מהקישור במייל",
+   "date": "2026-12-13",
+   "source": "email",
+   "note": "מ-Microsoft account team, 13.12.2026.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884431259602683414|msg-f:1884431259602683414"
   }
  ],
  "calendar": [
@@ -885,19 +885,19 @@
    "location": null
   },
   {
-   "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
-   "date": "2026-12-24",
-   "title": "אלוני",
-   "start": "08:00",
-   "end": "09:00",
-   "location": null
-  },
-  {
    "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261224T061500Z",
    "date": "2026-12-24",
    "title": "יואב – התחלה",
    "start": "08:15",
    "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
+   "date": "2026-12-24",
+   "title": "אלוני",
+   "start": "08:00",
+   "end": "09:00",
    "location": null
   },
   {
