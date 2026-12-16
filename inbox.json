@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T06:52:02+02:00",
+  "generated": "2026-12-16T06:52:03+02:00",
   "note": "נכתב על ידי Claude",
   "tasks": [
     {
@@ -258,14 +258,6 @@
       "list": "garden",
       "source": "claude",
       "note": "פברואר–מרץ, רק אחרי שחלפה סכנת הקרה ולפני הלבלוב. לפתוח את מרכז העץ; חוטרים וענפים יבשים. האשכולית – רק באפריל–מאי, אחרי הקטיף."
-    },
-    {
-      "id": "gm-1a22cb8ee2abd01b",
-      "title": "לחדש ביטוח רכב – הביטוח הנוכחי בהראל מסתיים",
-      "date": "2026-12-01",
-      "source": "email",
-      "note": "ממייל של הראל ביטוח מ-30.11.2026 (התקבל אחרי ריצת הבוקר הקודמת).",
-      "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883291408742993947|msg-f:1883291408742993947"
     },
     {
       "id": "gm-1a23f13a8070b2f2",
@@ -686,30 +678,6 @@
   ],
   "calendar": [
     {
-      "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261215T053000Z",
-      "date": "2026-12-15",
-      "title": "יואב – התחלה",
-      "start": "07:30",
-      "end": "07:31",
-      "location": null
-    },
-    {
-      "id": "cal-ffotm1gkf7edtje94dskg71u98",
-      "date": "2026-12-15",
-      "title": "✈️ DL249 Tel Aviv → New York (JFK)",
-      "start": "11:05",
-      "end": "23:44",
-      "location": "Ben Gurion Airport, Terminal 3"
-    },
-    {
-      "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20261215T095500Z",
-      "date": "2026-12-15",
-      "title": "יואב – סיום",
-      "start": "11:55",
-      "end": "11:56",
-      "location": null
-    },
-    {
       "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261216T090000Z",
       "date": "2026-12-16",
       "title": "פלדנקרייז",
@@ -811,7 +779,7 @@
       "title": "יציאה לספא SoJo – Uber מ-York Ave",
       "start": "17:15",
       "end": "18:00",
-      "location": "Edgewater, NJ (SoJo Spa Club)"
+      "location": "SoJo Spa Club, Edgewater NJ"
     },
     {
       "id": "cal-34d2ihbkk6h29k18kln68q3sdk",
@@ -819,7 +787,7 @@
       "title": "Check In for SoJo Spa Club",
       "start": "18:00",
       "end": "18:00",
-      "location": "660 River Rd, Edgewater, NJ"
+      "location": "660 River Rd, Edgewater NJ"
     },
     {
       "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261222T053000Z",
@@ -939,6 +907,30 @@
       "title": "יואב – סיום",
       "start": "13:25",
       "end": "13:26",
+      "location": null
+    },
+    {
+      "id": "cal-ds65tj5cboe1sombmk831d477k",
+      "date": "2026-12-29",
+      "title": "🎭 Buena Vista Social Club",
+      "start": "02:00",
+      "end": "04:30",
+      "location": "Broadway, New York"
+    },
+    {
+      "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261229T053000Z",
+      "date": "2026-12-29",
+      "title": "יואב – התחלה",
+      "start": "07:30",
+      "end": "07:31",
+      "location": null
+    },
+    {
+      "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20261229T095500Z",
+      "date": "2026-12-29",
+      "title": "יואב – סיום",
+      "start": "11:55",
+      "end": "11:56",
       "location": null
     }
   ],
