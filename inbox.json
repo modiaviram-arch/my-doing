@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-16T06:52:03+02:00",
+  "generated": "2026-12-17T06:52:05+02:00",
   "note": "נכתב על ידי Claude",
   "tasks": [
-    {
-      "id": "claude-20261108-kurkum-plant",
-      "title": "מכל 4.1 – שתילת חסה, תרד ומנגולד",
-      "date": "2026-12-02",
-      "source": "claude",
-      "note": "מנגולד בשורה האמצעית/אחורית 25–30 ס\"מ בין צמחים; חסה ותרד בחזית ובצדדים 20 ס\"מ. להחזיר השקיה מתונה. הומוס נוזלי פעם בשבועיים. לקטוף מהעלים החיצוניים בלבד."
-    },
     {
       "id": "claude-20261108-kurkum-irrigation",
       "title": "לפני הנסיעה – בדיקת השקיה אוטומטית למכל 4.1 ולגינה",
@@ -674,25 +667,17 @@
       "source": "email",
       "note": "רשות המסים, 14.12.2026 – מכתב חדש באזור האישי באתר.",
       "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884573477427137177"
+    },
+    {
+      "id": "gm-1a27d9620a12a000",
+      "title": "לאסוף חבילה מ-Temu (דואר ישראל) במינימרקט מור, כיכר בן גוריון 1, קריית טבעון",
+      "date": "2026-12-17",
+      "source": "delivery",
+      "note": "מקור: הודעת דואר ישראל, 16.12.2026.",
+      "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884713984176857088"
     }
   ],
   "calendar": [
-    {
-      "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261216T090000Z",
-      "date": "2026-12-16",
-      "title": "פלדנקרייז",
-      "start": "11:00",
-      "end": "12:00",
-      "location": null
-    },
-    {
-      "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261216T141000Z",
-      "date": "2026-12-16",
-      "title": "יואב – סיום",
-      "start": "16:10",
-      "end": "16:11",
-      "location": null
-    },
     {
       "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261217T061500Z",
       "date": "2026-12-17",
@@ -702,20 +687,20 @@
       "location": null
     },
     {
-      "id": "cal-6co6cdph6gpj2b9kc5i32b9kc4s32bb16som6b9g74r3ie1n6lj62d9g6c",
-      "date": "2026-12-17",
-      "title": "תספורת",
-      "start": "10:00",
-      "end": "11:00",
-      "location": "127 E 59th St, New York"
-    },
-    {
       "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261217T145500Z",
       "date": "2026-12-17",
       "title": "יואב – סיום",
       "start": "16:55",
       "end": "16:56",
       "location": null
+    },
+    {
+      "id": "cal-6co6cdph6gpj2b9kc5i32b9kc4s32bb16som6b9g74r3ie1n6lj62d9g6c",
+      "date": "2026-12-17",
+      "title": "תספורת",
+      "start": "17:00",
+      "end": "18:00",
+      "location": "127 E 59th St, New York"
     },
     {
       "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261218T061500Z",
@@ -779,7 +764,7 @@
       "title": "יציאה לספא SoJo – Uber מ-York Ave",
       "start": "17:15",
       "end": "18:00",
-      "location": "SoJo Spa Club, Edgewater NJ"
+      "location": "SoJo Spa Club, Edgewater, NJ"
     },
     {
       "id": "cal-34d2ihbkk6h29k18kln68q3sdk",
@@ -787,7 +772,7 @@
       "title": "Check In for SoJo Spa Club",
       "start": "18:00",
       "end": "18:00",
-      "location": "660 River Rd, Edgewater NJ"
+      "location": "660 River Rd, Edgewater, NJ"
     },
     {
       "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261222T053000Z",
@@ -931,6 +916,30 @@
       "title": "יואב – סיום",
       "start": "11:55",
       "end": "11:56",
+      "location": null
+    },
+    {
+      "id": "cal-r17gq7tn7kf8rjntjt1j455f9k",
+      "date": "2026-12-30",
+      "title": "✈️ DL234 New York (JFK) → Tel Aviv",
+      "start": "06:55",
+      "end": "17:30",
+      "location": "JFK Airport, Terminal 4"
+    },
+    {
+      "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261230T090000Z",
+      "date": "2026-12-30",
+      "title": "פלדנקרייז",
+      "start": "11:00",
+      "end": "12:00",
+      "location": null
+    },
+    {
+      "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261230T141000Z",
+      "date": "2026-12-30",
+      "title": "יואב – סיום",
+      "start": "16:10",
+      "end": "16:11",
       "location": null
     }
   ],
