@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:55:00+02:00",
+ "generated": "2026-12-20T06:55:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -251,27 +251,6 @@
    "list": "garden",
    "source": "claude",
    "note": "פברואר–מרץ, רק אחרי שחלפה סכנת הקרה ולפני הלבלוב. לפתוח את מרכז העץ; חוטרים וענפים יבשים. האשכולית – רק באפריל–מאי, אחרי הקטיף."
-  },
-  {
-   "id": "claude-20261204-sec-microsoft",
-   "title": "החלפת סיסמת Microsoft (חשבון ה-Outlook שמחובר למחשב המדיה) – מהטלפון",
-   "date": "2026-12-05",
-   "source": "claude",
-   "note": "לוודא שאימות דו-שלבי פעיל. בהתקנה החדשה של מחשב המדיה נכנסים כבר עם הסיסמה החדשה."
-  },
-  {
-   "id": "claude-20261204-sec-usb",
-   "title": "modipc: בדיקה קצרה והכנת דיסק-און-קי להתקנת Windows 11",
-   "date": "2026-12-05",
-   "source": "claude",
-   "note": "קודם בדיקה: Win+R ← %APPDATA%\\Microsoft – לוודא שאין AutoIt3.exe או קובץ ‎.a3x; ובמנהל המשימות ← Startup apps – שאין שורות חשודות בלי יצרן. אם נקי: להוריד את Media Creation Tool מעמוד Download Windows 11 באתר Microsoft ולהכין דיסק-און-קי של 8GB ומעלה (יימחק כולו)."
-  },
-  {
-   "id": "claude-20261204-sec-install",
-   "title": "מחשב המדיה: לוודא שהפענוח הסתיים, ואז התקנה נקייה של Windows 11 Pro",
-   "date": "2026-12-05",
-   "source": "claude",
-   "note": "בחלון BitLocker Drive Encryption: ליד New Volume (D:) צריך להופיע BitLocker off. רק אז: לנתק פיזית את כונן E, לאתחל מהדיסק-און-קי (F10), Custom install, למחוק רק את המחיצות של הדיסק בגודל כ-476GB (כונן C). בדיסק של כ-1.8TB (כונן D) לא נוגעים. אם יש ספק – לצלם ל-Claude לפני שמוחקים. השלבים המלאים בקובץ הסיכום, שלב ג'."
   },
   {
    "id": "claude-20261204-sec-nordpass",
@@ -746,19 +725,19 @@
    "location": null
   },
   {
-   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261224T061500Z",
-   "date": "2026-12-24",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
    "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
    "date": "2026-12-24",
    "title": "אלוני",
    "start": "08:00",
    "end": "09:00",
+   "location": null
+  },
+  {
+   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261224T061500Z",
+   "date": "2026-12-24",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
    "location": null
   },
   {
