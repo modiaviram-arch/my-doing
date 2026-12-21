@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:55:00+02:00",
+ "generated": "2026-12-21T06:55:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -251,20 +251,6 @@
    "list": "garden",
    "source": "claude",
    "note": "פברואר–מרץ, רק אחרי שחלפה סכנת הקרה ולפני הלבלוב. לפתוח את מרכז העץ; חוטרים וענפים יבשים. האשכולית – רק באפריל–מאי, אחרי הקטיף."
-  },
-  {
-   "id": "claude-20261204-sec-nordpass",
-   "title": "NordPass: החלפת סיסמת האב וסיסמת חשבון Nord – מהטלפון",
-   "date": "2026-12-06",
-   "source": "claude",
-   "note": "שתי סיסמאות נפרדות: חשבון Nord (משותף ל-NordVPN) וסיסמת האב של הכספת. לוודא MFA פעיל ולנתק מכל המכשירים. אפשר בעזרת מנהל הרשת. אחר כך להחליף בהדרגה גם GitHub (כולל הטוקן של My Doing), Tailscale ושאר השירותים שנכנסת אליהם ממחשב המדיה."
-  },
-  {
-   "id": "claude-20261204-sec-after",
-   "title": "מחשב המדיה אחרי ההתקנה: ESET, סריקת כוננים D ו-E, שחזור Tailscale",
-   "date": "2026-12-06",
-   "source": "claude",
-   "note": "לחבר לרשת רק כשמנהל הרשת זמין להפעיל את ESET. סריקה מלאה של D, ואז לחבר את E ולסרוק גם אותו, לפני שפותחים את 'גיבוי לפני התקנה'. Tailscale: להסיר את nuc-home הישן, להתקין מחדש, משתמש Media חדש ושיתוף E לפי Tailscale_Guide. לא להפעיל Meshnet של NordVPN. בסוף: לעדכן עם Claude את המדריך למהדורה 4."
   },
   {
    "id": "gm-1a24c91903601d0f",
@@ -637,22 +623,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-25cviemqqs20m3venhj5kof0ss_20261220T061500Z",
-   "date": "2026-12-20",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20261220T094000Z",
-   "date": "2026-12-20",
-   "title": "יואב – סיום",
-   "start": "11:40",
-   "end": "11:41",
-   "location": null
-  },
-  {
    "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261221T070500Z",
    "date": "2026-12-21",
    "title": "יואב – התחלה",
@@ -672,16 +642,24 @@
    "id": "cal-u2ln7savt81fpu6m5a1aaove7c",
    "date": "2026-12-21",
    "title": "יציאה לספא SoJo – Uber מ-York Ave",
-   "start": "17:15",
-   "end": "18:00",
+   "start": "16:15",
+   "end": "17:05",
    "location": "SoJo Spa Club, Edgewater, NJ"
   },
   {
    "id": "cal-34d2ihbkk6h29k18kln68q3sdk",
    "date": "2026-12-21",
-   "title": "Check In for SoJo Spa Club",
+   "title": "Check In for SoJo Spa Club #414430036",
    "start": "18:00",
    "end": "18:00",
+   "location": "660 River Rd, Edgewater, NJ"
+  },
+  {
+   "id": "cal-c84prn3969gol7ij6u7hpa7hf0",
+   "date": "2026-12-21",
+   "title": "Check In for SoJo Spa Club #514500021 - Appointment #AP1YQZY82EDPRR",
+   "start": "18:10",
+   "end": "18:10",
    "location": "660 River Rd, Edgewater, NJ"
   },
   {
@@ -890,6 +868,38 @@
    "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
    "start": "16:55",
    "end": "17:05",
+   "location": null
+  },
+  {
+   "id": "cal-g1criadag89ah64bvv0tn1oec4",
+   "date": "2027-01-03",
+   "title": "Tello: להחליף את החבילה ל-5 דולר (No data + 300 min)",
+   "start": null,
+   "end": null,
+   "location": null
+  },
+  {
+   "id": "cal-25cviemqqs20m3venhj5kof0ss_20270103T061500Z",
+   "date": "2027-01-03",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-hk1m34haqokps3vagojmmuud1s",
+   "date": "2027-01-03",
+   "title": "תשלום יתרה ל-NAI'A ‏(5,085$) עד 17.1",
+   "start": "09:00",
+   "end": "09:15",
+   "location": null
+  },
+  {
+   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20270103T094000Z",
+   "date": "2027-01-03",
+   "title": "יואב – סיום",
+   "start": "11:40",
+   "end": "11:41",
    "location": null
   }
  ],
