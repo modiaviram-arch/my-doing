@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T06:55:00+02:00",
+ "generated": "2026-12-22T06:52:17+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -619,49 +619,33 @@
    "source": "email",
    "note": "מקור: מייל מצוות האוצרות של UCL (מוזיאון פטרי), 18.12.2026.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882902508419561484|msg-f:1884926616058208603"
+  },
+  {
+   "id": "gm-1a29b8f405d07eea",
+   "title": "לקרוא את תשובת התמיכה של Oticon ולבצע את ההנחיות",
+   "date": "2026-12-22",
+   "source": "email",
+   "note": "מקור: מייל מהתמיכה של Oticon, 22.12.2026.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-a:r-4191063708644385500|msg-f:1885241277240344298"
+  },
+  {
+   "id": "gm-1a29aa45fa67e78f",
+   "title": "למלא את סקר Photora ב-PledgeBox (פרטים למשלוח המסך הנייד)",
+   "date": "2026-12-22",
+   "source": "email",
+   "note": "מקור: תזכורת מ-PledgeBox, 22.12.2026.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885225136561842063|msg-f:1885225136561842063"
+  },
+  {
+   "id": "gm-1a29af87d591d32d",
+   "title": "לוודא שאני אישרתי לאפליקציה Muse גישה לחשבון Google – ואם לא, להסיר",
+   "date": "2026-12-22",
+   "source": "email",
+   "note": "מקור: התראת אבטחה מ-Google, 22.12.2026.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885230916969812781|msg-f:1885230916969812781"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261221T070500Z",
-   "date": "2026-12-21",
-   "title": "יואב – התחלה",
-   "start": "09:05",
-   "end": "09:06",
-   "location": null
-  },
-  {
-   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20261221T112500Z",
-   "date": "2026-12-21",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
-   "id": "cal-u2ln7savt81fpu6m5a1aaove7c",
-   "date": "2026-12-21",
-   "title": "יציאה לספא SoJo – Uber מ-York Ave",
-   "start": "16:15",
-   "end": "17:05",
-   "location": "SoJo Spa Club, Edgewater, NJ"
-  },
-  {
-   "id": "cal-34d2ihbkk6h29k18kln68q3sdk",
-   "date": "2026-12-21",
-   "title": "Check In for SoJo Spa Club #414430036",
-   "start": "18:00",
-   "end": "18:00",
-   "location": "660 River Rd, Edgewater, NJ"
-  },
-  {
-   "id": "cal-c84prn3969gol7ij6u7hpa7hf0",
-   "date": "2026-12-21",
-   "title": "Check In for SoJo Spa Club #514500021 - Appointment #AP1YQZY82EDPRR",
-   "start": "18:10",
-   "end": "18:10",
-   "location": "660 River Rd, Edgewater, NJ"
-  },
   {
    "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261222T053000Z",
    "date": "2026-12-22",
@@ -900,6 +884,22 @@
    "title": "יואב – סיום",
    "start": "11:40",
    "end": "11:41",
+   "location": null
+  },
+  {
+   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20270104T070500Z",
+   "date": "2027-01-04",
+   "title": "יואב – התחלה",
+   "start": "09:05",
+   "end": "09:06",
+   "location": null
+  },
+  {
+   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20270104T112500Z",
+   "date": "2027-01-04",
+   "title": "יואב – סיום",
+   "start": "13:25",
+   "end": "13:26",
    "location": null
   }
  ],
