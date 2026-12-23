@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:52:17+02:00",
+ "generated": "2026-12-23T06:52:15+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -647,22 +647,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261222T053000Z",
-   "date": "2026-12-22",
-   "title": "יואב – התחלה",
-   "start": "07:30",
-   "end": "07:31",
-   "location": null
-  },
-  {
-   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20261222T095500Z",
-   "date": "2026-12-22",
-   "title": "יואב – סיום",
-   "start": "11:55",
-   "end": "11:56",
-   "location": null
-  },
-  {
    "id": "cal-qfs2dgsc7kfbps1s59g9ivdfn8",
    "date": "2026-12-23",
    "title": "🎭 The Rocky Horror Show",
@@ -687,6 +671,30 @@
    "location": null
   },
   {
+   "id": "cal-neql8uhk50sugm2pqjb83l7s9s",
+   "date": "2026-12-23",
+   "title": "🌳 סנטרל פארק ושוק Columbus Circle",
+   "start": "17:00",
+   "end": "19:00",
+   "location": "Columbus Circle, New York"
+  },
+  {
+   "id": "cal-b19ghmdt3n3nl1lu59lnudm73o",
+   "date": "2026-12-23",
+   "title": "🎄 Fifth Avenue, העץ ברוקפלר ו-Bryant Park",
+   "start": "19:30",
+   "end": "22:00",
+   "location": "Rockefeller Center, New York"
+  },
+  {
+   "id": "cal-dghmq1lf10ig96n66u337anhhk",
+   "date": "2026-12-23",
+   "title": "🚉 Grand Central — יריד החג וארוחת ערב מוקדמת",
+   "start": "23:00",
+   "end": "01:30",
+   "location": "Grand Central Terminal, New York"
+  },
+  {
    "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
    "date": "2026-12-24",
    "title": "אלוני",
@@ -709,6 +717,22 @@
    "start": "16:55",
    "end": "16:56",
    "location": null
+  },
+  {
+   "id": "cal-1ks6chk3raaeghc8035d0vta14",
+   "date": "2026-12-24",
+   "title": "🏛️ The Met — האגף המצרי ודיוקנאות פאיום",
+   "start": "17:00",
+   "end": "20:00",
+   "location": "The Metropolitan Museum of Art, New York"
+  },
+  {
+   "id": "cal-1n85otgrulaoh5i4ntkchgn2l4",
+   "date": "2026-12-24",
+   "title": "🌀 Guggenheim Museum",
+   "start": "21:30",
+   "end": "23:00",
+   "location": "Guggenheim Museum, New York"
   },
   {
    "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261225T061500Z",
@@ -900,6 +924,30 @@
    "title": "יואב – סיום",
    "start": "13:25",
    "end": "13:26",
+   "location": null
+  },
+  {
+   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20270105T053000Z",
+   "date": "2027-01-05",
+   "title": "יואב – התחלה",
+   "start": "07:30",
+   "end": "07:31",
+   "location": null
+  },
+  {
+   "id": "cal-70s3ge9k64sj4bb568pj4b9k74rj0bb160sj6b9k68s36dpn60rm2p326k",
+   "date": "2027-01-05",
+   "title": "תור לד\"ר משיעל סאמר",
+   "start": "09:20",
+   "end": "09:50",
+   "location": "מרוה 1, קריית טבעון"
+  },
+  {
+   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20270105T095500Z",
+   "date": "2027-01-05",
+   "title": "יואב – סיום",
+   "start": "11:55",
+   "end": "11:56",
    "location": null
   }
  ],
