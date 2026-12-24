@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T06:52:15+02:00",
+ "generated": "2026-12-24T06:52:14+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -647,46 +647,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-qfs2dgsc7kfbps1s59g9ivdfn8",
-   "date": "2026-12-23",
-   "title": "🎭 The Rocky Horror Show",
-   "start": "02:00",
-   "end": "04:30",
-   "location": "Studio 54, New York"
-  },
-  {
-   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261223T090000Z",
-   "date": "2026-12-23",
-   "title": "פלדנקרייז",
-   "start": "11:00",
-   "end": "12:00",
-   "location": null
-  },
-  {
-   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261223T141000Z",
-   "date": "2026-12-23",
-   "title": "יואב – סיום",
-   "start": "16:10",
-   "end": "16:11",
-   "location": null
-  },
-  {
-   "id": "cal-neql8uhk50sugm2pqjb83l7s9s",
-   "date": "2026-12-23",
-   "title": "🌳 סנטרל פארק ושוק Columbus Circle",
-   "start": "17:00",
-   "end": "19:00",
-   "location": "Columbus Circle, New York"
-  },
-  {
-   "id": "cal-b19ghmdt3n3nl1lu59lnudm73o",
-   "date": "2026-12-23",
-   "title": "🎄 Fifth Avenue, העץ ברוקפלר ו-Bryant Park",
-   "start": "19:30",
-   "end": "22:00",
-   "location": "Rockefeller Center, New York"
-  },
-  {
    "id": "cal-dghmq1lf10ig96n66u337anhhk",
    "date": "2026-12-23",
    "title": "🚉 Grand Central — יריד החג וארוחת ערב מוקדמת",
@@ -695,19 +655,19 @@
    "location": "Grand Central Terminal, New York"
   },
   {
-   "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
-   "date": "2026-12-24",
-   "title": "אלוני",
-   "start": "08:00",
-   "end": "09:00",
-   "location": null
-  },
-  {
    "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261224T061500Z",
    "date": "2026-12-24",
    "title": "יואב – התחלה",
    "start": "08:15",
    "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
+   "date": "2026-12-24",
+   "title": "אלוני",
+   "start": "08:00",
+   "end": "09:00",
    "location": null
   },
   {
@@ -948,6 +908,22 @@
    "title": "יואב – סיום",
    "start": "11:55",
    "end": "11:56",
+   "location": null
+  },
+  {
+   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20270106T090000Z",
+   "date": "2027-01-06",
+   "title": "פלדנקרייז",
+   "start": "11:00",
+   "end": "12:00",
+   "location": null
+  },
+  {
+   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20270106T141000Z",
+   "date": "2027-01-06",
+   "title": "יואב – סיום",
+   "start": "16:10",
+   "end": "16:11",
    "location": null
   }
  ],
