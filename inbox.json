@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:52:14+02:00",
+ "generated": "2026-12-25T06:52:15+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -643,25 +643,17 @@
    "source": "email",
    "note": "מקור: התראת אבטחה מ-Google, 22.12.2026.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885230916969812781|msg-f:1885230916969812781"
+  },
+  {
+   "id": "gm-1a2aaabe14bb02ba",
+   "title": "לקבל חבילה מ-MTM WATCH (FedEx) בניו יורק – צפויה ב-28.12, 9:10–13:10",
+   "date": "2026-12-28",
+   "source": "delivery",
+   "note": "מקור: הודעת FedEx, 25.12.2026; שעות לפי שעון ניו יורק, לפני הטיסה הביתה.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885507127376282298"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-dghmq1lf10ig96n66u337anhhk",
-   "date": "2026-12-23",
-   "title": "🚉 Grand Central — יריד החג וארוחת ערב מוקדמת",
-   "start": "23:00",
-   "end": "01:30",
-   "location": "Grand Central Terminal, New York"
-  },
-  {
-   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261224T061500Z",
-   "date": "2026-12-24",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
   {
    "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
    "date": "2026-12-24",
@@ -669,30 +661,6 @@
    "start": "08:00",
    "end": "09:00",
    "location": null
-  },
-  {
-   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261224T145500Z",
-   "date": "2026-12-24",
-   "title": "יואב – סיום",
-   "start": "16:55",
-   "end": "16:56",
-   "location": null
-  },
-  {
-   "id": "cal-1ks6chk3raaeghc8035d0vta14",
-   "date": "2026-12-24",
-   "title": "🏛️ The Met — האגף המצרי ודיוקנאות פאיום",
-   "start": "17:00",
-   "end": "20:00",
-   "location": "The Metropolitan Museum of Art, New York"
-  },
-  {
-   "id": "cal-1n85otgrulaoh5i4ntkchgn2l4",
-   "date": "2026-12-24",
-   "title": "🌀 Guggenheim Museum",
-   "start": "21:30",
-   "end": "23:00",
-   "location": "Guggenheim Museum, New York"
   },
   {
    "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261225T061500Z",
@@ -717,6 +685,22 @@
    "start": "16:55",
    "end": "17:05",
    "location": null
+  },
+  {
+   "id": "cal-ue69eec770udvjupn9qj2eckpk",
+   "date": "2026-12-25",
+   "title": "🌿 High Line עד Hudson Yards",
+   "start": "18:00",
+   "end": "20:00",
+   "location": "The High Line, New York, NY"
+  },
+  {
+   "id": "cal-0694ifoevlmcouotth3eq9vb68",
+   "date": "2026-12-25",
+   "title": "⛸️ Bryant Park Winter Village",
+   "start": "21:30",
+   "end": "00:00",
+   "location": "Bryant Park, New York, NY"
   },
   {
    "id": "cal-25cviemqqs20m3venhj5kof0ss_20261227T061500Z",
@@ -924,6 +908,30 @@
    "title": "יואב – סיום",
    "start": "16:10",
    "end": "16:11",
+   "location": null
+  },
+  {
+   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20270107T061500Z",
+   "date": "2027-01-07",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-c5j32e1mc9gj2b9jcpj64b9k74r66bb26gs6cb9l74r38cb671j6acb3co",
+   "date": "2027-01-07",
+   "title": "דלית",
+   "start": "10:00",
+   "end": "11:00",
+   "location": null
+  },
+  {
+   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20270107T145500Z",
+   "date": "2027-01-07",
+   "title": "יואב – סיום",
+   "start": "16:55",
+   "end": "16:56",
    "location": null
   }
  ],
