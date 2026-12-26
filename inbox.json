@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T06:52:15+02:00",
+ "generated": "2026-12-26T06:52:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -581,14 +581,6 @@
    "note": "לפני הגיזום (תאנה 4.1, רימון 9.1, תות 16.1): לצלם כל עץ משניים–שלושה כיוונים, כשכל העץ בתמונה, על רקע שמיים או קיר בהיר, ועוד תקריב על נקודות ההסתעפות. קלוד יחזיר את הצילומים עם סימון מקומות החיתוך. תות: רק אחרי שהעלים נשרו; אם עדיין בעלווה – לדחות את הצילום והגיזום שלו."
   },
   {
-   "id": "gm-1a25b848735a388b",
-   "title": "לאסוף 2 חבילות מ-ZIG-ZAG בפט סייף קריית טבעון (זייד אלכסנדר 7)",
-   "date": "2026-12-11",
-   "source": "delivery",
-   "note": "הודעות הגעה מ-ZIG-ZAG (Buzzr) מ-9.12.2026; מומלץ לאסוף תוך 48 שעות.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884114640436869259"
-  },
-  {
    "id": "gm-1a26d83f18428616",
    "title": "לבדוק התראת אבטחה בחשבון Microsoft – להיכנס ישירות לאתר, לא מהקישור במייל",
    "date": "2026-12-13",
@@ -663,44 +655,12 @@
    "location": null
   },
   {
-   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20261225T061500Z",
-   "date": "2026-12-25",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20261225T112500Z",
-   "date": "2026-12-25",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
-   "id": "cal-gv55t9e2c1livmag832nmvp27g_20261225T145500Z",
-   "date": "2026-12-25",
-   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
-   "start": "16:55",
-   "end": "17:05",
-   "location": null
-  },
-  {
-   "id": "cal-ue69eec770udvjupn9qj2eckpk",
-   "date": "2026-12-25",
-   "title": "🌿 High Line עד Hudson Yards",
-   "start": "18:00",
-   "end": "20:00",
-   "location": "The High Line, New York, NY"
-  },
-  {
-   "id": "cal-0694ifoevlmcouotth3eq9vb68",
-   "date": "2026-12-25",
-   "title": "⛸️ Bryant Park Winter Village",
-   "start": "21:30",
-   "end": "00:00",
-   "location": "Bryant Park, New York, NY"
+   "id": "cal-pt63e32of040ibk46jd0ri27nk",
+   "date": "2026-12-26",
+   "title": "🏛️ The Met — האגף המצרי ודיוקנאות פאיום",
+   "start": "22:00",
+   "end": "01:00",
+   "location": "The Metropolitan Museum of Art, New York"
   },
   {
    "id": "cal-25cviemqqs20m3venhj5kof0ss_20261227T061500Z",
@@ -733,6 +693,14 @@
    "start": "13:25",
    "end": "13:26",
    "location": null
+  },
+  {
+   "id": "cal-ogo88jh43huvtsal8r512bkqps",
+   "date": "2026-12-28",
+   "title": "🎨 MoMA",
+   "start": "17:30",
+   "end": "20:30",
+   "location": "The Museum of Modern Art, New York"
   },
   {
    "id": "cal-ds65tj5cboe1sombmk831d477k",
@@ -932,6 +900,38 @@
    "title": "יואב – סיום",
    "start": "16:55",
    "end": "16:56",
+   "location": null
+  },
+  {
+   "id": "cal-chj36o9j6lj38b9m6lj3ib9kchhmabb270p3abb2cgo6cd3270q3ao9j74",
+   "date": "2027-01-08",
+   "title": "נועה וחברים.",
+   "start": "08:00",
+   "end": "09:00",
+   "location": null
+  },
+  {
+   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20270108T061500Z",
+   "date": "2027-01-08",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20270108T112500Z",
+   "date": "2027-01-08",
+   "title": "יואב – סיום",
+   "start": "13:25",
+   "end": "13:26",
+   "location": null
+  },
+  {
+   "id": "cal-gv55t9e2c1livmag832nmvp27g_20270108T145500Z",
+   "date": "2027-01-08",
+   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
+   "start": "16:55",
+   "end": "17:05",
    "location": null
   }
  ],
