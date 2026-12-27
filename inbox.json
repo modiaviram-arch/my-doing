@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:52:00+02:00",
+ "generated": "2026-12-27T06:52:00+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -251,14 +251,6 @@
    "list": "garden",
    "source": "claude",
    "note": "פברואר–מרץ, רק אחרי שחלפה סכנת הקרה ולפני הלבלוב. לפתוח את מרכז העץ; חוטרים וענפים יבשים. האשכולית – רק באפריל–מאי, אחרי הקטיף."
-  },
-  {
-   "id": "gm-1a24c91903601d0f",
-   "title": "לחדש את טוקן הגישה של GitHub (my-doing) – פג תוקף בעוד שבוע",
-   "date": "2026-12-12",
-   "source": "email",
-   "note": "התראה מ-GitHub, 6.12.2026 – הטוקן 'my-doing' פג בעוד 7 ימים.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1883851653415705871"
   },
   {
    "id": "cl-garden-20261208-d1",
@@ -677,6 +669,14 @@
    "start": "11:40",
    "end": "11:41",
    "location": null
+  },
+  {
+   "id": "cal-f338lpggtt8j93rpupka31kegg",
+   "date": "2026-12-27",
+   "title": "🏛️ Brooklyn Museum — דיוקנאות פאיום",
+   "start": "18:00",
+   "end": "21:00",
+   "location": "Brooklyn Museum, New York"
   },
   {
    "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261228T070500Z",
