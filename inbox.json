@@ -1,14 +1,7 @@
 {
- "generated": "2026-12-27T06:52:00+02:00",
+ "generated": "2026-12-28T06:52:07+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
-  {
-   "id": "claude-20261108-kurkum-irrigation",
-   "title": "לפני הנסיעה – בדיקת השקיה אוטומטית למכל 4.1 ולגינה",
-   "date": "2026-12-13",
-   "source": "claude",
-   "note": "לוודא שהטפטפות במכל 4.1 מגיעות לכל השתילים ושמחזור ההשקיה פעיל. נסיעה ב-15.12."
-  },
   {
    "id": "cl-garden-20261108-1",
    "title": "כורכום (מכל 4.1) – לשלוף את קני השורש",
@@ -573,14 +566,6 @@
    "note": "לפני הגיזום (תאנה 4.1, רימון 9.1, תות 16.1): לצלם כל עץ משניים–שלושה כיוונים, כשכל העץ בתמונה, על רקע שמיים או קיר בהיר, ועוד תקריב על נקודות ההסתעפות. קלוד יחזיר את הצילומים עם סימון מקומות החיתוך. תות: רק אחרי שהעלים נשרו; אם עדיין בעלווה – לדחות את הצילום והגיזום שלו."
   },
   {
-   "id": "gm-1a26d83f18428616",
-   "title": "לבדוק התראת אבטחה בחשבון Microsoft – להיכנס ישירות לאתר, לא מהקישור במייל",
-   "date": "2026-12-13",
-   "source": "email",
-   "note": "מ-Microsoft account team, 13.12.2026.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884431259602683414|msg-f:1884431259602683414"
-  },
-  {
    "id": "gm-1a275997c32aca99",
    "title": "לעיין במכתב מרשות המסים באזור האישי (עדכון פטור מתקרת הקצבה)",
    "date": "2026-12-15",
@@ -643,49 +628,17 @@
    "list": "trips",
    "source": "claude",
    "note": "טיסות אייר חיפה לפאפוס הוזמנו (מספר הזמנה 558BE3F2). יציאה 27.5, עזיבה 31.5 – 4 לילות. דף המלון: https://www.lhw.com/hotel/Anassa-Neo-Chorio-Polis-Cyprus"
+  },
+  {
+   "id": "gm-1a2b8c66c2ba8175",
+   "title": "טיסת DL234 לתל אביב – להחליט אם להקדים/לשנות בגלל מזג האוויר (שינוי ללא תוספת)",
+   "date": "2026-12-28",
+   "source": "email",
+   "note": "התראת מזג אוויר מ-Delta Air Lines, 27.12.2026; אם לא משנים – אין צורך בפעולה, רק לעקוב אחרי סטטוס הטיסה.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885755241966240117|msg-f:1885755241966240117"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-cor6copp6opmab9i64o30b9k6ph36b9oc9i3abb568q6ae1g70o66dpgcg",
-   "date": "2026-12-24",
-   "title": "אלוני",
-   "start": "08:00",
-   "end": "09:00",
-   "location": null
-  },
-  {
-   "id": "cal-pt63e32of040ibk46jd0ri27nk",
-   "date": "2026-12-26",
-   "title": "🏛️ The Met — האגף המצרי ודיוקנאות פאיום",
-   "start": "22:00",
-   "end": "01:00",
-   "location": "The Metropolitan Museum of Art, New York"
-  },
-  {
-   "id": "cal-25cviemqqs20m3venhj5kof0ss_20261227T061500Z",
-   "date": "2026-12-27",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20261227T094000Z",
-   "date": "2026-12-27",
-   "title": "יואב – סיום",
-   "start": "11:40",
-   "end": "11:41",
-   "location": null
-  },
-  {
-   "id": "cal-f338lpggtt8j93rpupka31kegg",
-   "date": "2026-12-27",
-   "title": "🏛️ Brooklyn Museum — דיוקנאות פאיום",
-   "start": "18:00",
-   "end": "21:00",
-   "location": "Brooklyn Museum, New York"
-  },
   {
    "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261228T070500Z",
    "date": "2026-12-28",
@@ -940,6 +893,22 @@
    "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
    "start": "16:55",
    "end": "17:05",
+   "location": null
+  },
+  {
+   "id": "cal-25cviemqqs20m3venhj5kof0ss_20270110T061500Z",
+   "date": "2027-01-10",
+   "title": "יואב – התחלה",
+   "start": "08:15",
+   "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20270110T094000Z",
+   "date": "2027-01-10",
+   "title": "יואב – סיום",
+   "start": "11:40",
+   "end": "11:41",
    "location": null
   }
  ],
