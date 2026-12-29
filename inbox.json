@@ -622,14 +622,6 @@
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885507127376282298"
   },
   {
-   "id": "cl-cyprus-20261227-1",
-   "title": "להזמין את מלון Anassa בקפריסין – 27–31.5.2027",
-   "date": "2027-01-03",
-   "list": "trips",
-   "source": "claude",
-   "note": "טיסות אייר חיפה לפאפוס הוזמנו (מספר הזמנה 558BE3F2). יציאה 27.5, עזיבה 31.5 – 4 לילות. דף המלון: https://www.lhw.com/hotel/Anassa-Neo-Chorio-Polis-Cyprus"
-  },
-  {
    "id": "gm-1a2b8c66c2ba8175",
    "title": "טיסת DL234 לתל אביב – להחליט אם להקדים/לשנות בגלל מזג האוויר (שינוי ללא תוספת)",
    "date": "2026-12-28",
@@ -925,6 +917,7 @@
   "cl-garden-20261122-2",
   "cl-garden-20261122-4",
   "cl-garden-20261122-5",
-  "cl-garden-20261122-9"
+  "cl-garden-20261122-9",
+  "cl-cyprus-20261227-1"
  ]
 }
