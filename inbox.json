@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:52:07+02:00",
+ "generated": "2026-12-29T06:52:30+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -602,7 +602,7 @@
    "title": "למלא את סקר Photora ב-PledgeBox (פרטים למשלוח המסך הנייד)",
    "date": "2026-12-22",
    "source": "email",
-   "note": "מקור: תזכורת מ-PledgeBox, 22.12.2026.",
+   "note": "מקור: תזכורת מ-PledgeBox, 22.12.2026. עדכון 29.12: התשלום בסקר תוקן ואפשר להשלים אותו.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885225136561842063|msg-f:1885225136561842063"
   },
   {
@@ -628,33 +628,25 @@
    "source": "email",
    "note": "התראת מזג אוויר מ-Delta Air Lines, 27.12.2026; אם לא משנים – אין צורך בפעולה, רק לעקוב אחרי סטטוס הטיסה.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885755241966240117|msg-f:1885755241966240117"
+  },
+  {
+   "id": "gm-1a2bf777e8e2ef7b",
+   "title": "לשלם את חשבון הגז של סופרגז פאוור",
+   "date": "2026-12-29",
+   "source": "email",
+   "note": "מקור: מייל מסופרגז פאוור, 29.12.2026.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885872963365039995|msg-f:1885872963365039995"
+  },
+  {
+   "id": "gm-1a2bff61a9aa2111",
+   "title": "התראת אבטחה: לבדוק את הגישה של Muse לחשבון Google המשני",
+   "date": "2026-12-29",
+   "source": "email",
+   "note": "מקור: התראת אבטחה מ-Google, 29.12.2026 – חשבון אחר מזה שבהתראה מ-22.12.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885881663908094225|msg-f:1885881663908094225"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20261228T070500Z",
-   "date": "2026-12-28",
-   "title": "יואב – התחלה",
-   "start": "09:05",
-   "end": "09:06",
-   "location": null
-  },
-  {
-   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20261228T112500Z",
-   "date": "2026-12-28",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
-   "id": "cal-ogo88jh43huvtsal8r512bkqps",
-   "date": "2026-12-28",
-   "title": "🎨 MoMA",
-   "start": "17:30",
-   "end": "20:30",
-   "location": "The Museum of Modern Art, New York"
-  },
   {
    "id": "cal-ds65tj5cboe1sombmk831d477k",
    "date": "2026-12-29",
@@ -901,6 +893,22 @@
    "title": "יואב – סיום",
    "start": "11:40",
    "end": "11:41",
+   "location": null
+  },
+  {
+   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20270111T070500Z",
+   "date": "2027-01-11",
+   "title": "יואב – התחלה",
+   "start": "09:05",
+   "end": "09:06",
+   "location": null
+  },
+  {
+   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20270111T112500Z",
+   "date": "2027-01-11",
+   "title": "יואב – סיום",
+   "start": "13:25",
+   "end": "13:26",
    "location": null
   }
  ],
