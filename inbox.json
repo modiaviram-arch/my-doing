@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:52:30+02:00",
+ "generated": "2026-12-30T06:52:17+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -566,14 +566,6 @@
    "note": "לפני הגיזום (תאנה 4.1, רימון 9.1, תות 16.1): לצלם כל עץ משניים–שלושה כיוונים, כשכל העץ בתמונה, על רקע שמיים או קיר בהיר, ועוד תקריב על נקודות ההסתעפות. קלוד יחזיר את הצילומים עם סימון מקומות החיתוך. תות: רק אחרי שהעלים נשרו; אם עדיין בעלווה – לדחות את הצילום והגיזום שלו."
   },
   {
-   "id": "gm-1a275997c32aca99",
-   "title": "לעיין במכתב מרשות המסים באזור האישי (עדכון פטור מתקרת הקצבה)",
-   "date": "2026-12-15",
-   "source": "email",
-   "note": "רשות המסים, 14.12.2026 – מכתב חדש באזור האישי באתר.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884573477427137177"
-  },
-  {
    "id": "gm-1a27d9620a12a000",
    "title": "לאסוף חבילה מ-Temu (דואר ישראל) במינימרקט מור, כיכר בן גוריון 1, קריית טבעון",
    "date": "2026-12-17",
@@ -647,30 +639,6 @@
   }
  ],
  "calendar": [
-  {
-   "id": "cal-ds65tj5cboe1sombmk831d477k",
-   "date": "2026-12-29",
-   "title": "🎭 Buena Vista Social Club",
-   "start": "02:00",
-   "end": "04:30",
-   "location": "Broadway, New York"
-  },
-  {
-   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20261229T053000Z",
-   "date": "2026-12-29",
-   "title": "יואב – התחלה",
-   "start": "07:30",
-   "end": "07:31",
-   "location": null
-  },
-  {
-   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20261229T095500Z",
-   "date": "2026-12-29",
-   "title": "יואב – סיום",
-   "start": "11:55",
-   "end": "11:56",
-   "location": null
-  },
   {
    "id": "cal-r17gq7tn7kf8rjntjt1j455f9k",
    "date": "2026-12-30",
@@ -909,6 +877,22 @@
    "title": "יואב – סיום",
    "start": "13:25",
    "end": "13:26",
+   "location": null
+  },
+  {
+   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20270112T053000Z",
+   "date": "2027-01-12",
+   "title": "יואב – התחלה",
+   "start": "07:30",
+   "end": "07:31",
+   "location": null
+  },
+  {
+   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20270112T095500Z",
+   "date": "2027-01-12",
+   "title": "יואב – סיום",
+   "start": "11:55",
+   "end": "11:56",
    "location": null
   }
  ],
