@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:52:17+02:00",
+ "generated": "2026-12-31T06:52:11+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -636,39 +636,31 @@
    "source": "email",
    "note": "מקור: התראת אבטחה מ-Google, 29.12.2026 – חשבון אחר מזה שבהתראה מ-22.12.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885881663908094225|msg-f:1885881663908094225"
+  },
+  {
+   "id": "gm-1a2c77c1bb7e7564",
+   "title": "להשיב ל-Travel Guard: האם להמשיך בביטול ביטוח השהייה (מלון Anassa)",
+   "date": "2026-12-31",
+   "source": "email",
+   "note": "מקור: מייל מ-Travel Guard, 30.12.2026 – כתבו שהפוליסה תקפה ומבקשים אישור אם לבטל.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885864098262706786|msg-f:1886014017919415652"
   }
  ],
  "calendar": [
-  {
-   "id": "cal-r17gq7tn7kf8rjntjt1j455f9k",
-   "date": "2026-12-30",
-   "title": "✈️ DL234 New York (JFK) → Tel Aviv",
-   "start": "06:55",
-   "end": "17:30",
-   "location": "JFK Airport, Terminal 4"
-  },
-  {
-   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261230T090000Z",
-   "date": "2026-12-30",
-   "title": "פלדנקרייז",
-   "start": "11:00",
-   "end": "12:00",
-   "location": null
-  },
-  {
-   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20261230T141000Z",
-   "date": "2026-12-30",
-   "title": "יואב – סיום",
-   "start": "16:10",
-   "end": "16:11",
-   "location": null
-  },
   {
    "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261231T061500Z",
    "date": "2026-12-31",
    "title": "יואב – התחלה",
    "start": "08:15",
    "end": "08:16",
+   "location": null
+  },
+  {
+   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261230T090000Z",
+   "date": "2026-12-31",
+   "title": "פלדנקרייז",
+   "start": "11:00",
+   "end": "12:00",
    "location": null
   },
   {
@@ -893,6 +885,22 @@
    "title": "יואב – סיום",
    "start": "11:55",
    "end": "11:56",
+   "location": null
+  },
+  {
+   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20270113T090000Z",
+   "date": "2027-01-13",
+   "title": "פלדנקרייז",
+   "start": "11:00",
+   "end": "12:00",
+   "location": null
+  },
+  {
+   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20270113T141000Z",
+   "date": "2027-01-13",
+   "title": "יואב – סיום",
+   "start": "16:10",
+   "end": "16:11",
    "location": null
   }
  ],
