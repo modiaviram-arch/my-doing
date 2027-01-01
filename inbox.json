@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:52:11+02:00",
+ "generated": "2027-01-01T06:52:08+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -566,14 +566,6 @@
    "note": "לפני הגיזום (תאנה 4.1, רימון 9.1, תות 16.1): לצלם כל עץ משניים–שלושה כיוונים, כשכל העץ בתמונה, על רקע שמיים או קיר בהיר, ועוד תקריב על נקודות ההסתעפות. קלוד יחזיר את הצילומים עם סימון מקומות החיתוך. תות: רק אחרי שהעלים נשרו; אם עדיין בעלווה – לדחות את הצילום והגיזום שלו."
   },
   {
-   "id": "gm-1a27d9620a12a000",
-   "title": "לאסוף חבילה מ-Temu (דואר ישראל) במינימרקט מור, כיכר בן גוריון 1, קריית טבעון",
-   "date": "2026-12-17",
-   "source": "delivery",
-   "note": "מקור: הודעת דואר ישראל, 16.12.2026.",
-   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884713984176857088"
-  },
-  {
    "id": "gm-1a289ac541d4215b",
    "title": "להשיב למוזיאון פטרי (UCL) – לאשר את אופן השימוש בתמונות בבקשת הגישה למחקר",
    "date": "2026-12-19",
@@ -648,46 +640,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20261231T061500Z",
-   "date": "2026-12-31",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20261230T090000Z",
-   "date": "2026-12-31",
-   "title": "פלדנקרייז",
-   "start": "11:00",
-   "end": "12:00",
-   "location": null
-  },
-  {
-   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20261231T145500Z",
-   "date": "2026-12-31",
-   "title": "יואב – סיום",
-   "start": "16:55",
-   "end": "16:56",
-   "location": null
-  },
-  {
-   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20270101T061500Z",
-   "date": "2027-01-01",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20270101T112500Z",
-   "date": "2027-01-01",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
    "id": "cal-gv55t9e2c1livmag832nmvp27g_20270101T145500Z",
    "date": "2027-01-01",
    "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
@@ -704,51 +656,11 @@
    "location": null
   },
   {
-   "id": "cal-25cviemqqs20m3venhj5kof0ss_20270103T061500Z",
-   "date": "2027-01-03",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
    "id": "cal-hk1m34haqokps3vagojmmuud1s",
    "date": "2027-01-03",
    "title": "תשלום יתרה ל-NAI'A ‏(5,085$) עד 17.1",
    "start": "09:00",
    "end": "09:15",
-   "location": null
-  },
-  {
-   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20270103T094000Z",
-   "date": "2027-01-03",
-   "title": "יואב – סיום",
-   "start": "11:40",
-   "end": "11:41",
-   "location": null
-  },
-  {
-   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20270104T070500Z",
-   "date": "2027-01-04",
-   "title": "יואב – התחלה",
-   "start": "09:05",
-   "end": "09:06",
-   "location": null
-  },
-  {
-   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20270104T112500Z",
-   "date": "2027-01-04",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
-   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20270105T053000Z",
-   "date": "2027-01-05",
-   "title": "יואב – התחלה",
-   "start": "07:30",
-   "end": "07:31",
    "location": null
   },
   {
@@ -760,11 +672,11 @@
    "location": "מרוה 1, קריית טבעון"
   },
   {
-   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20270105T095500Z",
-   "date": "2027-01-05",
-   "title": "יואב – סיום",
-   "start": "11:55",
-   "end": "11:56",
+   "id": "cal-6cq38dpmc8s6cb9lccq66b9k6thj6b9oc4sj4bb46ko32c1kc5j30c1jco",
+   "date": "2027-01-06",
+   "title": "ענתי",
+   "start": null,
+   "end": null,
    "location": null
   },
   {
@@ -776,59 +688,11 @@
    "location": null
   },
   {
-   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20270106T141000Z",
-   "date": "2027-01-06",
-   "title": "יואב – סיום",
-   "start": "16:10",
-   "end": "16:11",
-   "location": null
-  },
-  {
-   "id": "cal-e1t0nkhrt144jh22ufhnftb9cg_20270107T061500Z",
-   "date": "2027-01-07",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
    "id": "cal-c5j32e1mc9gj2b9jcpj64b9k74r66bb26gs6cb9l74r38cb671j6acb3co",
    "date": "2027-01-07",
    "title": "דלית",
    "start": "10:00",
    "end": "11:00",
-   "location": null
-  },
-  {
-   "id": "cal-7mc4mm7834f2gl8ehtfnn5o78s_20270107T145500Z",
-   "date": "2027-01-07",
-   "title": "יואב – סיום",
-   "start": "16:55",
-   "end": "16:56",
-   "location": null
-  },
-  {
-   "id": "cal-chj36o9j6lj38b9m6lj3ib9kchhmabb270p3abb2cgo6cd3270q3ao9j74",
-   "date": "2027-01-08",
-   "title": "נועה וחברים.",
-   "start": "08:00",
-   "end": "09:00",
-   "location": null
-  },
-  {
-   "id": "cal-181q68pkclbk0njqdskrdfgk5g_20270108T061500Z",
-   "date": "2027-01-08",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-e32ljmmpua6kiragtq4cfpdd3o_20270108T112500Z",
-   "date": "2027-01-08",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
    "location": null
   },
   {
@@ -840,67 +704,11 @@
    "location": null
   },
   {
-   "id": "cal-25cviemqqs20m3venhj5kof0ss_20270110T061500Z",
-   "date": "2027-01-10",
-   "title": "יואב – התחלה",
-   "start": "08:15",
-   "end": "08:16",
-   "location": null
-  },
-  {
-   "id": "cal-h7tqut1c5au7cj8qvkqo4u2rh8_20270110T094000Z",
-   "date": "2027-01-10",
-   "title": "יואב – סיום",
-   "start": "11:40",
-   "end": "11:41",
-   "location": null
-  },
-  {
-   "id": "cal-jhgj0uf4i74b2hbe5r0hcd57v8_20270111T070500Z",
-   "date": "2027-01-11",
-   "title": "יואב – התחלה",
-   "start": "09:05",
-   "end": "09:06",
-   "location": null
-  },
-  {
-   "id": "cal-80r9f01nkgnn0fl1n1pa22nf2o_20270111T112500Z",
-   "date": "2027-01-11",
-   "title": "יואב – סיום",
-   "start": "13:25",
-   "end": "13:26",
-   "location": null
-  },
-  {
-   "id": "cal-76prcoh56rc0j8p3dq1gbhvkkc_20270112T053000Z",
-   "date": "2027-01-12",
-   "title": "יואב – התחלה",
-   "start": "07:30",
-   "end": "07:31",
-   "location": null
-  },
-  {
-   "id": "cal-61i68cph68pj4b9k6gr6ab9k6sqj8b9p6soj0b9o70qjaohgcphj4p32co_20270112T095500Z",
-   "date": "2027-01-12",
-   "title": "יואב – סיום",
-   "start": "11:55",
-   "end": "11:56",
-   "location": null
-  },
-  {
    "id": "cal-nvvn9jgkfucfd5o9k18jadpiag_20270113T090000Z",
    "date": "2027-01-13",
    "title": "פלדנקרייז",
    "start": "11:00",
    "end": "12:00",
-   "location": null
-  },
-  {
-   "id": "cal-nqpefejns9mlj4jf4b9sc7ht6g_20270113T141000Z",
-   "date": "2027-01-13",
-   "title": "יואב – סיום",
-   "start": "16:10",
-   "end": "16:11",
    "location": null
   }
  ],
