@@ -773,7 +773,7 @@ function listTopicCard(l){
     <div class="btns"><button class="btn p" data-lact="open">פתח</button><button class="btn" data-lact="snooze7">דחה שבוע</button><button class="btn" data-lact="snooze30">דחה חודש</button><button class="btn" data-lact="off">בטל תזכורת</button></div></div></div>`;
 }
 
-const todayGroups=(()=>{try{return Object.assign({ev:true,deliv:true,today:true,tmrw:false,week:false,done:true},JSON.parse(localStorage.getItem('todayGroups')||'{}'));}catch(e){return {ev:true,deliv:true,today:true,tmrw:false,week:false,done:true};}})();
+const todayGroups=(()=>{try{return Object.assign({ev:true,deliv:true,today:true,mail:true,soon:true,later:false,tmrw:false,week:false,done:true},JSON.parse(localStorage.getItem('todayGroups')||'{}'));}catch(e){return {ev:true,deliv:true,today:true,mail:true,soon:true,later:false,tmrw:false,week:false,done:true};}})();
 function grp(key,label,inner,count,cls=''){return `<details class="grp ${cls}" data-g="${key}" ${todayGroups[key]?'open':''}><summary><span>${label}<span class="cnt">${count}</span></span></summary>${inner}</details>`;}
 async function renderToday(){
   const T=today(),T1=addDays(T,1),T7=addDays(T,7);
@@ -784,20 +784,28 @@ async function renderToday(){
   const conds=open.filter(i=>i.type==='cond'&&i.date&&i.date<=T);
   const topics=open.filter(i=>i.type==='topic'&&i.date&&i.date<=T);
   const listRem=lists.filter(l=>l.remind&&l.remind.date&&l.remind.date<=T);
-  const deliv=open.filter(i=>i.type==='task'&&i.source==='delivery'&&i.date&&i.date<=T);
-  const tasks=open.filter(i=>i.type==='task'&&i.source!=='delivery'&&i.date&&i.date<=T).sort((a,b)=>(b.rollovers||0)-(a.rollovers||0)||(a.time||'99').localeCompare(b.time||'99')||a.createdAt-b.createdAt);
-  const tomorrow=open.filter(i=>i.type==='task'&&i.date===T1);
-  const week=open.filter(i=>i.type==='task'&&i.date>T1&&i.date<=T7).sort((a,b)=>a.date.localeCompare(b.date));
+  /* 0.36: "היום שלך" — four sections in time order: היום / מהדואר / בימים הקרובים / בהמשך; every item (calendar events too) has a tick circle */
+  const isMail=i=>i.source==='email'||i.source==='delivery';
+  const byPrio=(a,b)=>(b.rollovers||0)-(a.rollovers||0)||(a.time||'99').localeCompare(b.time||'99')||a.createdAt-b.createdAt;
+  const due=open.filter(i=>i.type==='task'&&i.date&&i.date<=T);
+  const mail=due.filter(isMail).sort(byPrio);
+  const tasks=due.filter(i=>!isMail(i)).sort(byPrio);
+  const soonT=open.filter(i=>i.type==='task'&&i.date>T&&i.date<=T7);
+  const laterT=open.filter(i=>i.type==='task'&&i.date>T7);
   let h='';const TC=i=>taskCard(i,{today:true});
-  const evCard=e=>`<div class="card ev" data-ev="${esc(e.id)}"><div class="evicon" style="width:40px;flex:none;text-align:center;font-size:22px">📅</div><div class="t"><div class="n">${esc(e.title)}</div><div class="m">${e.start?'<span class="pill" dir="ltr">'+esc(e.start)+(e.end?'–'+esc(e.end):'')+'</span>':'<span>כל היום</span>'}${e.location?'<span>📍 '+esc(e.location)+'</span>':''}</div></div><button class="more" data-act="hideEv" title="הסתר">✕</button></div>`;
-  const calV=cal.filter(e=>!hidden.has(e.id));
-  if(calV.length)h+=grp('ev','📅 ביומן היום',calV.map(evCard).join(''),calV.length);
+  const evCard=(e,showDate)=>`<div class="card ev" data-ev="${esc(e.id)}"><button class="circle" data-act="doneEv" aria-label="סמן כטופל"></button><div class="t"><div class="n">📅 ${esc(e.title)}</div><div class="m">${e.start?'<span class="pill" dir="ltr">'+esc(e.start)+(e.end?'–'+esc(e.end):'')+'</span>':'<span>כל היום</span>'}${showDate?'<span>📅 '+esc(fmtDate(e.date))+'</span>':''}${e.location?'<span>📍 '+esc(e.location)+'</span>':''}</div></div></div>`;
+  const calV=cal.filter(e=>!hidden.has(e.id)).sort((a,b)=>(a.start||'').localeCompare(b.start||''));
+  const calSoon=calAll.filter(e=>e.date>T&&e.date<=T7&&!hidden.has(e.id));
+  const calLater=calAll.filter(e=>e.date>T7&&!hidden.has(e.id));
+  /* events and tasks of the coming days in one list, by date and then by hour (all-day first) */
+  const mix=(evs,tks)=>evs.map(e=>({d:e.date,t:e.start||'',h:evCard(e,true)})).concat(tks.map(i=>({d:i.date,t:i.time||'99',h:taskCard(i,{today:true,showDate:true})}))).sort((a,b)=>a.d.localeCompare(b.d)||a.t.localeCompare(b.t)).map(x=>x.h).join('');
+  const dT=new Date(T+'T00:00:00');
+  h+=`<div class="small" style="padding:2px 6px 0">היום שלך · רשימה אחת לפי סדר הזמנים. נוגעים בעיגול שליד פריט כדי לסמן שטופל.</div>`;
   if(conds.length||topics.length||listRem.length){h+=`<h2>🔔 תזכורות</h2>`;conds.forEach(i=>h+=condCard(i));topics.forEach(i=>h+=topicCard(i));listRem.forEach(l=>h+=listTopicCard(l));}
-  if(deliv.length)h+=grp('deliv','📦 דואר ומשלוחים לאסוף',deliv.map(TC).join(''),deliv.length);
-  h+=grp('today','✅ משימות היום',tasks.length?tasks.map(TC).join(''):`<div class="empty"><b>🌤️</b>אין משימות להיום. הוסף למעלה — בהקלדה או בקול.</div>`,tasks.filter(i=>!pendingDone.has(i.id)).length);
-  const calT1=calAll.filter(e=>e.date===T1&&!hidden.has(e.id));
-  if(tomorrow.length||calT1.length)h+=grp('tmrw','מחר',calT1.map(evCard).join('')+tomorrow.map(TC).join(''),tomorrow.length+calT1.length,'sub');
-  if(week.length)h+=grp('week','השבוע',week.map(i=>taskCard(i,{today:true,showDate:true})).join(''),week.length,'sub');
+  h+=grp('today','☀️ היום · '+DAYS[dT.getDay()]+' '+dT.getDate()+'.'+(dT.getMonth()+1)+'\u200f',(calV.length||tasks.length)?calV.map(e=>evCard(e)).join('')+tasks.map(TC).join(''):`<div class="empty"><b>🌤️</b>אין משימות להיום. הוסף למעלה — בהקלדה או בקול.</div>`,calV.length+tasks.filter(i=>!pendingDone.has(i.id)).length);
+  if(mail.length)h+=grp('mail','📧 מהדואר',mail.map(TC).join(''),mail.filter(i=>!pendingDone.has(i.id)).length);
+  if(soonT.length||calSoon.length)h+=grp('soon','🗓️ בימים הקרובים',mix(calSoon,soonT),soonT.length+calSoon.length);
+  if(laterT.length||calLater.length)h+=grp('later','⏭️ בהמשך',mix(calLater,laterT),laterT.length+calLater.length,'sub');
   if(doneToday.length)h+=grp('done','✓ בוצעו היום',doneToday.map(doneTodayCard).join(''),doneToday.length,'sub done');
   const v=document.getElementById('v-today');v.innerHTML=h;
   v.querySelectorAll('details.grp').forEach(d=>d.addEventListener('toggle',()=>{todayGroups[d.dataset.g]=d.open;try{localStorage.setItem('todayGroups',JSON.stringify(todayGroups));}catch(e){}}));
@@ -895,6 +903,7 @@ function goBack(){if(history.state&&history.state.sub){history.back();}else{more
 window.addEventListener('popstate',()=>{if(moreSub){moreSub=null;render();}});
 const settingsOpen=(()=>{try{return Object.assign({gen:true,ai:false,gh:false,dev:false,adv:false},JSON.parse(localStorage.getItem('settingsOpen')||'{}'));}catch(e){return {gen:true,ai:false,gh:false,dev:false,adv:false};}})();
 function openWhatsNew(){openSheet(`<h3>✨ מה חדש</h3><div class="small" style="line-height:1.6">
+<b>0.36</b> — מסך "היום" הוא עכשיו "היום שלך": ארבעה סעיפים לפי סדר הזמנים — היום · מהדואר · בימים הקרובים · בהמשך — ועיגול סימון לכל פריט, גם לאירועי יומן (סימון אירוע = טופל, עם "בטל"). "המשימות שלי" עברה לכאן.<br>
 <b>0.35</b> — Claude יכול להחליף משימות ששלח: משימות פתוחות שהוחלפו עוברות לסל (אפשר לשחזר משם).<br>
 <b>0.34</b> — לשונית "יומן" הוסרה מהסרגל התחתון; היומן (מה בוצע) נמצא עכשיו ב"עוד", ליד הסל.<br>
 <b>0.31</b> — הודעות אחידות (ירוק ✓ / אדום ⚠ + "נסה שוב"); "בטל" לדחייה, העברה ושחזור; הצעת כפילות בתוך הטופס; טופס לא נסגר כששמירה נכשלת; אחרי חזרת רשת נשלח לבד; פעולות סנכרון בתור; כשל קליטה מ-Claude מדווח בשורת המצב.<br>
@@ -1102,7 +1111,8 @@ document.querySelector('main').addEventListener('click',async e=>{
     if(a==='off'){if(l.remind&&l.remind.repeat){l.remind.date=nextOccurrence({repeat:l.remind.repeat},today());}else l.remind=null;await saveLists();render();return;}
     return;}
   const a=b.dataset.act;
-  if(a==='hideEv'){const id=b.closest('[data-ev]').dataset.ev;const hid=new Set((await DB.kget('hiddenEvents'))||[]);hid.add(id);await DB.kset('hiddenEvents',[...hid]);render();return;}
+  if(a==='hideEv'||a==='doneEv'){const id=b.closest('[data-ev]').dataset.ev;const hid=new Set((await DB.kget('hiddenEvents'))||[]);hid.add(id);await DB.kset('hiddenEvents',[...hid]);render();
+    if(a==='doneEv')toast('✓ סומן כטופל','בטל',async()=>{const h2=new Set((await DB.kget('hiddenEvents'))||[]);h2.delete(id);await DB.kset('hiddenEvents',[...h2]);render();});return;}
   const card=b.closest('[data-id]');if(!card)return;const it=items.find(x=>x.id===card.dataset.id);if(!it)return;
   switch(a){
     case 'done': if(it.status==='done'&&!pendingDone.has(it.id)){it.status='open';it.doneAt=null;await save(it);}else if(pendingDone.has(it.id)){await undoDone(it);return;}else await complete(it);return;
@@ -1681,7 +1691,7 @@ function handleShare(){
 }
 
 /* ===================== Update check ===================== */
-const APP_VER='0.35';
+const APP_VER='0.36';
 async function checkUpdate(manual){
   try{const r=await fetch('version.txt?ts='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
     if(/^\d+(\.\d+)*$/.test(v)&&v!==APP_VER){toast('יש גרסה חדשה ('+v+')','עדכן עכשיו',async()=>{if('serviceWorker' in navigator){const regs=await navigator.serviceWorker.getRegistrations();for(const g of regs)await g.unregister();}if(window.caches){for(const k of await caches.keys())await caches.delete(k);}location.replace(location.pathname+'?u='+Date.now());});}
