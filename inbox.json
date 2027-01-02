@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:52:08+02:00",
+ "generated": "2027-01-02T11:22:43+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -640,14 +640,6 @@
  ],
  "calendar": [
   {
-   "id": "cal-gv55t9e2c1livmag832nmvp27g_20270101T145500Z",
-   "date": "2027-01-01",
-   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
-   "start": "16:55",
-   "end": "17:05",
-   "location": null
-  },
-  {
    "id": "cal-g1criadag89ah64bvv0tn1oec4",
    "date": "2027-01-03",
    "title": "Tello: להחליף את החבילה ל-5 דולר (No data + 300 min)",
@@ -656,11 +648,27 @@
    "location": null
   },
   {
+   "id": "cal-65gjicr2ccp3cb9n60pj2b9k6ti34bb16tj3eb9kc8pj8c9i61ij2c1n6k",
+   "date": "2027-01-03",
+   "title": "זימון תור לאיסוף דואר",
+   "start": "09:00",
+   "end": "10:00",
+   "location": null
+  },
+  {
    "id": "cal-hk1m34haqokps3vagojmmuud1s",
    "date": "2027-01-03",
    "title": "תשלום יתרה ל-NAI'A ‏(5,085$) עד 17.1",
    "start": "09:00",
    "end": "09:15",
+   "location": null
+  },
+  {
+   "id": "cal-c8om2pb569j66b9i6cojgb9k6lhmcb9o6limcb9lckqjeeb260om6o9j64",
+   "date": "2027-01-04",
+   "title": "שר\"פ + להחתים את רופא הצלילה",
+   "start": "09:00",
+   "end": "10:00",
    "location": null
   },
   {
@@ -709,6 +717,14 @@
    "title": "פלדנקרייז",
    "start": "11:00",
    "end": "12:00",
+   "location": null
+  },
+  {
+   "id": "cal-gv55t9e2c1livmag832nmvp27g_20270115T145500Z",
+   "date": "2027-01-15",
+   "title": "להירשם לפלדנקרייז (ראשון 17:00) באפליקציית הקאנטרי",
+   "start": "16:55",
+   "end": "17:05",
    "location": null
   }
  ],
