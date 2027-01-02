@@ -1,4 +1,4 @@
-const CACHE = 'my-doing-v0.36-2027-01-02';
+const CACHE = 'my-doing-v0.37-2027-01-02';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -26,9 +26,9 @@ self.addEventListener('fetch', e => {
   }
   if (e.request.method !== 'GET') return;
   if (url.origin !== location.origin) return; // API calls, fonts: straight to network
-  // inbox.json: network first, never cached
-  if (url.pathname.endsWith('/inbox.json') || url.pathname.endsWith('/version.txt') || url.pathname.endsWith('/backup.json') || url.pathname.endsWith('/outbox.json')) {
-    e.respondWith(fetch(e.request).catch(() => new Response('{"tasks":[]}', {headers: {'content-type': 'application/json'}})));
+  // version.txt: network only, never cached (personal data is no longer served from this site)
+  if (url.pathname.endsWith('/version.txt')) {
+    e.respondWith(fetch(e.request).catch(() => new Response('', {status: 503})));
     return;
   }
   // navigations (including share-target URLs with query strings) -> app shell, network first so updates arrive

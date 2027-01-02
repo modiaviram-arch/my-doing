@@ -608,10 +608,12 @@ async function dedupExisting(){
 }
 
 /* ===================== Inbox from Claude ===================== */
-async function pullInbox(){
+async function pullInbox(manual){
   try{
-    const res=await fetch('inbox.json?ts='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);
-    const data=await res.json();
+    /* 0.37: the inbox lives in the private data repo, so it is read through the API with the token */
+    if(!settings.ghToken){if(manual)toast('כדי למשוך מ-Claude צריך טוקן GitHub — עוד ← סנכרון');return;}
+    const raw=await ghRaw('inbox.json');if(raw===null)throw new Error(NO_DATA_REPO);
+    const data=JSON.parse(raw);
     const imported=importedSet;let n=0,dups=0;
     /* 0.35: Claude can retire inbox tasks it is replacing — data.retire lists extIds; still-open ones go to the recycle bin, once (restoring from the bin sticks) */
     let ret=0;for(const rid of (data.retire||[])){const k='retire:'+rid;if(imported.has(k))continue;imported.add(k);imported.add(rid);
@@ -903,6 +905,7 @@ function goBack(){if(history.state&&history.state.sub){history.back();}else{more
 window.addEventListener('popstate',()=>{if(moreSub){moreSub=null;render();}});
 const settingsOpen=(()=>{try{return Object.assign({gen:true,ai:false,gh:false,dev:false,adv:false},JSON.parse(localStorage.getItem('settingsOpen')||'{}'));}catch(e){return {gen:true,ai:false,gh:false,dev:false,adv:false};}})();
 function openWhatsNew(){openSheet(`<h3>✨ מה חדש</h3><div class="small" style="line-height:1.6">
+<b>0.37</b> — הנתונים עברו למאגר פרטי: המשימות והיומן מ-Claude, הדיווח והגיבוי נקראים ונכתבים רק עם הטוקן, והאפליקציה מסרבת לכתוב למאגר שאינו פרטי.<br>
 <b>0.36</b> — מסך "היום" הוא עכשיו "היום שלך": ארבעה סעיפים לפי סדר הזמנים — היום · מהדואר · בימים הקרובים · בהמשך — ועיגול סימון לכל פריט, גם לאירועי יומן (סימון אירוע = טופל, עם "בטל"). "המשימות שלי" עברה לכאן.<br>
 <b>0.35</b> — Claude יכול להחליף משימות ששלח: משימות פתוחות שהוחלפו עוברות לסל (אפשר לשחזר משם).<br>
 <b>0.34</b> — לשונית "יומן" הוסרה מהסרגל התחתון; היומן (מה בוצע) נמצא עכשיו ב"עוד", ליד הסל.<br>
@@ -949,7 +952,7 @@ function renderMore(){
     ${ex('פעם ביום (ובלחיצה) האפליקציה שולחת למאגר מה בוצע, נדחה ונמחק — כך Claude יודע מה קרה — ומעלה גיבוי מלא מוצפן. אותם טוקן וסיסמה מאפשרים גם סנכרון בין טלפון למחשב.')}
     <form id="syncForm" action="#" method="post" onsubmit="return false" style="margin:0">
     <input type="text" name="username" value="my-doing-backup" autocomplete="username" readonly style="position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);pointer-events:none" tabindex="-1" aria-hidden="true">
-    <label class="lbl">טוקן GitHub</label>${ex('מאפשר לאפליקציה לכתוב למאגר. Fine-grained, הרשאת Contents על my-doing בלבד.')}
+    <label class="lbl">טוקן GitHub</label>${ex('מאפשר לאפליקציה לכתוב למאגר. Fine-grained, הרשאת Contents על my-doing-data בלבד.')}
     <div class="row" style="gap:4px"><input id="ghToken" type="password" value="${esc(settings.ghToken||'')}" autocomplete="off"><button type="button" class="btn" data-eye="ghToken" style="flex:0 0 auto">👁</button></div>
     <label class="lbl">סיסמת הצפנה לגיבוי</label>${ex('הגיבוי וקובצי הסנכרון מוצפנים בסיסמה הזו; בלעדיה הגיבוי לא נשלח. אין לה שחזור — אותה סיסמה בטלפון ובמחשב; תן לגוגל לשמור אותה כשהוא מציע.')}
     <div class="row" style="gap:4px"><input id="backupPass" name="password" type="password" value="${esc(settings.backupPass||'')}" autocomplete="current-password"><button type="button" class="btn" data-eye="backupPass" style="flex:0 0 auto">👁</button></div>
@@ -1364,7 +1367,7 @@ async function ocrList(dataUrl){
 }
 
 /* ===================== GitHub sync: outbox + encrypted backup (0.18) ===================== */
-const GH={owner:'modiaviram-arch',repo:'my-doing',branch:'main',outbox:'outbox.json',backup:'backup.json',syncDir:'sync'};
+const GH={owner:'modiaviram-arch',repo:'my-doing-data',branch:'main',outbox:'outbox.json',backup:'backup.json',syncDir:'sync'};
 const b64=u8=>{let s='';for(let i=0;i<u8.length;i+=0x8000)s+=String.fromCharCode.apply(null,u8.subarray(i,i+0x8000));return btoa(s);};
 const unb64=str=>Uint8Array.from(atob(str),c=>c.charCodeAt(0));
 const utf8b64=str=>b64(new TextEncoder().encode(str));
@@ -1372,7 +1375,18 @@ async function ghGet(path){
   const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${path}?ref=${GH.branch}`,{headers:{Authorization:'Bearer '+settings.ghToken,Accept:'application/vnd.github+json'},cache:'no-store'});
   if(r.status===404)return null;if(!r.ok)throw new Error('GitHub '+r.status+(r.status===401?' — טוקן לא תקין':r.status===403?' — אין הרשאה לריפו':''));return r.json();
 }
+const NO_DATA_REPO='אין גישה למאגר הנתונים הפרטי my-doing-data — בדוק שהטוקן מורשה אליו';
+/* 0.37: never write personal data to a repo that is not private. Checked once per app session. */
+let privateOk=false;
+async function assertPrivateRepo(){
+  if(privateOk)return;
+  const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}`,{headers:{Authorization:'Bearer '+settings.ghToken,Accept:'application/vnd.github+json'},cache:'no-store'});
+  if(r.status===404)throw new Error(NO_DATA_REPO);if(!r.ok)throw new Error('GitHub '+r.status+(r.status===401?' — טוקן לא תקין':''));
+  if((await r.json()).private!==true)throw new Error('מאגר הנתונים אינו פרטי — לא נשלח דבר');
+  privateOk=true;
+}
 async function ghPut(path,content,message){
+  await assertPrivateRepo();
   const cur=await ghGet(path);
   const body={message,content:utf8b64(content),branch:GH.branch};if(cur&&cur.sha)body.sha=cur.sha;
   const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${path}`,{method:'PUT',headers:{Authorization:'Bearer '+settings.ghToken,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
@@ -1441,7 +1455,8 @@ window.addEventListener('online',()=>{updateStatus();setTimeout(async()=>{try{aw
 async function fillSyncLine(){const e=document.getElementById('syncInfo');if(!e)return;const last=await DB.kget('lastSync'),err=await DB.kget('lastSyncErr');e.textContent=(settings.ghToken?'':'לא מוגדר טוקן. ')+(last?'סנכרון אחרון: '+new Date(last).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'}):'עדיין לא סונכרן')+(settings.backupPass?' · גיבוי מוצפן פעיל':' · אין סיסמת גיבוי — נשלח רק דיווח')+(err?' · שגיאה אחרונה: '+err:'');}
 async function restoreFromGitHub(){
   let env=null;
-  try{const r=await fetch('backup.json?ts='+Date.now(),{cache:'no-store'});if(r.ok)env=await r.json();}catch(e){}
+  if(!settings.ghToken){toast('כדי לשחזר צריך קודם להזין טוקן GitHub ולשמור');return;}
+  try{const t=await ghRaw(GH.backup);if(t)env=JSON.parse(t);}catch(e){toast('⚠ הגיבוי לא נקרא: '+((e&&e.message)||e));return;}
   if(!env||!env.data){toast('לא נמצא גיבוי בריפו');return;}
   openSheet(`<h3>⬇️ שחזור מגיבוי</h3><div class="small">גיבוי מ-${esc(env.exported?new Date(env.exported).toLocaleString('he-IL'):'?')} · ${esc(String(env.items||''))} פריטים · גרסה ${esc(env.app||'?')}</div>
     <form action="#" onsubmit="return false" style="margin:0"><input type="text" name="username" value="my-doing-backup" autocomplete="username" readonly style="position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);pointer-events:none" tabindex="-1" aria-hidden="true"><label class="lbl" style="margin-top:10px">סיסמת ההצפנה (גוגל ימלא בטביעת אצבע אם נשמרה)</label><div class="row" style="gap:4px"><input id="rsPass" name="password" type="password" value="${esc(settings.backupPass||'')}" autocomplete="current-password"><button type="button" class="btn" id="rsEye" style="flex:0 0 auto">👁</button></div></form>
@@ -1466,7 +1481,7 @@ async function shareBackup(){
 document.querySelector('main').addEventListener('click',async e=>{
   if(e.target.id==='exportBtn'){const data={exported:new Date().toISOString(),items,lists,contacts,settings:{skipSat:settings.skipSat},imported:await DB.kget('imported')};const blob=new Blob([JSON.stringify(data,null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-doing-'+today()+'.json';a.click();}
   if(e.target.id==='saveSettings'){settings.apiKey=document.getElementById('apiKey').value.trim();settings.model=document.getElementById('model').value.trim()||'claude-sonnet-5-5';await saveSettings();toast('נשמר');}
-  if(e.target.id==='pullBtn'){await pullInbox();render();}
+  if(e.target.id==='pullBtn'){await pullInbox(true);render();}
   if(e.target.closest&&e.target.closest('[data-eye]')){const i=document.getElementById(e.target.closest('[data-eye]').dataset.eye);i.type=i.type==='password'?'text':'password';return;}
   if(e.target.id==='saveSync'){settings.ghToken=document.getElementById('ghToken').value.trim();settings.backupPass=document.getElementById('backupPass').value;await saveDeviceName();await saveSettings();await offerPasswordSave();toast('נשמר');}
   if(e.target.id==='saveDev'){await saveDeviceName();toast('✓ נשמר');return;}
@@ -1691,7 +1706,7 @@ function handleShare(){
 }
 
 /* ===================== Update check ===================== */
-const APP_VER='0.36';
+const APP_VER='0.37';
 async function checkUpdate(manual){
   try{const r=await fetch('version.txt?ts='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
     if(/^\d+(\.\d+)*$/.test(v)&&v!==APP_VER){toast('יש גרסה חדשה ('+v+')','עדכן עכשיו',async()=>{if('serviceWorker' in navigator){const regs=await navigator.serviceWorker.getRegistrations();for(const g of regs)await g.unregister();}if(window.caches){for(const k of await caches.keys())await caches.delete(k);}location.replace(location.pathname+'?u='+Date.now());});}
@@ -1759,7 +1774,7 @@ async function _pullDevices(force){
     const shas=(await DB.kget('devShas'))||{};const devs=(await DB.kget('devices'))||{};
     if(!files.length){
       // bootstrap: no other device has written a sync file yet — merge backup.json once (same password, same merge)
-      if(!(await DB.kget('bootstrapped'))){try{const r=await fetch('backup.json?ts='+Date.now(),{cache:'no-store'});if(r.ok){const env=await r.json();if(env&&env.data){const d=await decryptJSON(env,settings.backupPass);total+=await mergeRemote(d,'הגיבוי בריפו');}}}catch(e){syncLog('אתחול מהגיבוי נכשל: '+(e.message||e));}await DB.kset('bootstrapped',1);}
+      if(!(await DB.kget('bootstrapped'))){try{const t=await ghRaw(GH.backup);if(t){const env=JSON.parse(t);if(env&&env.data){const d=await decryptJSON(env,settings.backupPass);total+=await mergeRemote(d,'הגיבוי בריפו');}}}catch(e){syncLog('אתחול מהגיבוי נכשל: '+(e.message||e));}await DB.kset('bootstrapped',1);}
     }
     for(const f of files){
       if(shas[f.name]===f.sha){continue;}
