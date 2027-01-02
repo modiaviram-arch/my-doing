@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:22:43+02:00",
+ "generated": "2027-01-02T11:24:18+02:00",
  "note": "נכתב על ידי Claude",
  "tasks": [
   {
@@ -636,31 +636,61 @@
    "source": "email",
    "note": "מקור: מייל מ-Travel Guard, 30.12.2026 – כתבו שהפוליסה תקפה ומבקשים אישור אם לבטל.",
    "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1885864098262706786|msg-f:1886014017919415652"
+  },
+  {
+   "id": "ms-20270102-zigzag3",
+   "title": "לאסוף משלוח שלישי מחו\"ל (XLT125818434) מפט סייף, זייד אלכסנדר 7, קריית טבעון",
+   "date": "2027-01-02",
+   "source": "delivery",
+   "note": "Buzzr / ZIG-ZAG, 25.11.2026. א'–ה' 09:00–19:00, שישי 09:00–13:00. קוד האיסוף במייל. הועבר מ\"המשימות שלי\", פתוח שם מ-25.11 — אם כבר נאסף, לסמן.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1882839364796899573"
+  },
+  {
+   "id": "ms-20270102-mishar-hasefer",
+   "title": "להתקשר לחנות \"מסחר הספר\" (04-8628540, לבקש את דוידוב) בעניין \"שר הטבעות\"",
+   "date": "2027-01-02",
+   "source": "email",
+   "note": "בוקספר (חיפה), 15.12.2026: הספר שהוזמן חסר זמנית. הועבר מ\"המשימות שלי\".",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1884632847721445598"
+  },
+  {
+   "id": "ms-20270102-naia-medical",
+   "title": "Outlook: להחתים רופא על העמוד האחרון של הטופס הרפואי של NAI'A ולשלוח ל-Betty",
+   "date": "2027-01-02",
+   "source": "email",
+   "note": "Betty Tawake (NAI'A), 17–18.12.2026: דרישת הביטוח לצוללים בני 70 ומעלה, לקראת ההפלגה ב-17.4.2027. האישור הקיים מ-26.10 אינו מספיק; מורידים את הטופס בנוסח החדש (PDF) מהקישור שבמייל, מחתימים רופא ושולחים אליה. היא לא ענתה אם נדרש דווקא רופא צלילה. ביומן: שר\"פ + החתמת רופא הצלילה, שני 4.1 ב-09:00. הועבר מ\"המשימות שלי\"."
+  },
+  {
+   "id": "ms-20270102-fyi-dbrand-aohi",
+   "title": "לידיעה בלבד: ההזמנה מ-dbrand נמסרה; המטען של AOHi בדרך לישראל",
+   "date": "2027-01-02",
+   "source": "email",
+   "note": "אין פעולה נדרשת; סימון = הבנתי. הועבר מ\"המשימות שלי\"."
+  },
+  {
+   "id": "ms-20270102-doar-tor",
+   "title": "זימון תור לאיסוף דואר – יחידת הדואר זבולון 2, קריית עמל, קריית טבעון (עד 10:00)",
+   "date": "2027-01-03",
+   "time": "09:00",
+   "source": "delivery",
+   "note": "דואר ישראל, 1.1.2027: משלוח RE0000073357M (מ-yun tu) ממתין ביחידת הדואר; נדרש לזמן תור מראש. מופיע גם ביומן Google.",
+   "url": "https://mail.google.com/mail/?authuser=modiaviram@gmail.com#all/thread-f:1886175452286701261"
+  },
+  {
+   "id": "ms-20270102-tello",
+   "title": "Tello: להחליף את החבילה ל-No data + 300 min (5 דולר), כך שיחול בחידוש ב-19.1",
+   "date": "2027-01-03",
+   "source": "calendar",
+   "note": "באתר tello.com: ☰ ← My Tello ← Plans ← No data + 300 min; לבחור שהשינוי יחול במועד החידוש (לא Now). באותה הזדמנות: לבטל את החידוש האוטומטי של המספר הישן ב-eSIM Plus (Settings ← Manage Subscriptions) לפני 5.1.2027. מופיע גם ביומן Google."
   }
  ],
  "calendar": [
   {
-   "id": "cal-g1criadag89ah64bvv0tn1oec4",
-   "date": "2027-01-03",
-   "title": "Tello: להחליף את החבילה ל-5 דולר (No data + 300 min)",
-   "start": null,
-   "end": null,
-   "location": null
-  },
-  {
-   "id": "cal-65gjicr2ccp3cb9n60pj2b9k6ti34bb16tj3eb9kc8pj8c9i61ij2c1n6k",
-   "date": "2027-01-03",
-   "title": "זימון תור לאיסוף דואר",
+   "id": "cal-c8om2pb569j66b9i6cojgb9k6lhmcb9o6limcb9lckqjeeb260om6o9j64",
+   "date": "2027-01-04",
+   "title": "שר\"פ + להחתים את רופא הצלילה",
    "start": "09:00",
    "end": "10:00",
-   "location": null
-  },
-  {
-   "id": "cal-hk1m34haqokps3vagojmmuud1s",
-   "date": "2027-01-03",
-   "title": "תשלום יתרה ל-NAI'A ‏(5,085$) עד 17.1",
-   "start": "09:00",
-   "end": "09:15",
    "location": null
   },
   {
