@@ -903,6 +903,7 @@ function goBack(){if(history.state&&history.state.sub){history.back();}else{more
 window.addEventListener('popstate',()=>{if(moreSub){moreSub=null;render();}});
 const settingsOpen=(()=>{try{return Object.assign({gen:true,ai:false,gh:false,dev:false,adv:false},JSON.parse(localStorage.getItem('settingsOpen')||'{}'));}catch(e){return {gen:true,ai:false,gh:false,dev:false,adv:false};}})();
 function openWhatsNew(){openSheet(`<h3>✨ מה חדש</h3><div class="small" style="line-height:1.6">
+<b>0.37</b> — תיקון "שלח ל-Claude וגבה": אם בכותרת של משימה יש מפתח או טוקן, הוא מוסתר בקובץ שנשלח ל-Claude (המשימה בטלפון לא משתנה) — כך GitHub לא חוסם יותר את השליחה. הגיבוי המוצפן עולה גם אם השליחה ל-Claude נכשלת, והודעת השגיאה מסבירה בעברית מה קרה.<br>
 <b>0.36</b> — מסך "היום" הוא עכשיו "היום שלך": ארבעה סעיפים לפי סדר הזמנים — היום · מהדואר · בימים הקרובים · בהמשך — ועיגול סימון לכל פריט, גם לאירועי יומן (סימון אירוע = טופל, עם "בטל"). "המשימות שלי" עברה לכאן.<br>
 <b>0.35</b> — Claude יכול להחליף משימות ששלח: משימות פתוחות שהוחלפו עוברות לסל (אפשר לשחזר משם).<br>
 <b>0.34</b> — לשונית "יומן" הוסרה מהסרגל התחתון; היומן (מה בוצע) נמצא עכשיו ב"עוד", ליד הסל.<br>
@@ -1376,7 +1377,7 @@ async function ghPut(path,content,message){
   const cur=await ghGet(path);
   const body={message,content:utf8b64(content),branch:GH.branch};if(cur&&cur.sha)body.sha=cur.sha;
   const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${path}`,{method:'PUT',headers:{Authorization:'Bearer '+settings.ghToken,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
-  if(!r.ok){let m='';try{m=(await r.json()).message||'';}catch(e){}throw new Error('GitHub '+r.status+(r.status===401?' — טוקן לא תקין':r.status===403?' — לטוקן אין הרשאת כתיבה':r.status===409?' — התנגשות, נסה שוב':'')+(m?' ('+m+')':''));}
+  if(!r.ok){let m='';try{m=(await r.json()).message||'';}catch(e){}throw new Error('GitHub '+r.status+(/secret/i.test(m)?' — GitHub חסם את הקובץ כי יש בו משהו שנראה כמו מפתח או טוקן (בכותרת של משימה). ההגדרות שלך תקינות':r.status===401?' — טוקן לא תקין':r.status===403?' — לטוקן אין הרשאת כתיבה':r.status===409?' — התנגשות, נסה שוב':'')+(m?' ('+m+')':''));}
   return r.json();
 }
 /* ---- encryption: PBKDF2 (310k, SHA-256) -> AES-GCM-256 ---- */
@@ -1385,7 +1386,29 @@ async function encryptJSON(obj,pass){const salt=crypto.getRandomValues(new Uint8
 async function decryptJSON(env,pass){const key=await deriveKey(pass,unb64(env.salt));const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(env.iv)},key,unb64(env.data));return JSON.parse(new TextDecoder().decode(pt));}
 /* ---- what goes out ---- */
 function exportData(){return {exported:new Date().toISOString(),app:APP_VER,items,lists,contacts,settings:{skipSat:settings.skipSat,model:settings.model,syncAuto:settings.syncAuto},imported:[...importedSet],tombs,deviceId:device&&device.id,deviceName:device&&device.name};}
+/* 0.37: the outbox is plain text, and GitHub refuses a file that holds something that looks like a key or token.
+   Anything key-like inside a title is replaced before sending; the task itself is untouched on the phone. */
+const SECRET_KNOWN=/(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_\-]{20,}|AIza[0-9A-Za-z_\-]{30,}|tskey-[A-Za-z0-9_\-]{10,}|xox[abprs]-[A-Za-z0-9\-]{10,}|AKIA[0-9A-Z]{16}|eyJ[A-Za-z0-9_\-]{15,}\.[A-Za-z0-9_\-\.]{10,}|glpat-[A-Za-z0-9_\-]{15,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)/g;
+const SECRET_MARK='[מפתח הוסתר]';
+function scrubSecrets(str){
+  if(typeof str!=='string'||!str)return str;
+  let out=str.replace(SECRET_KNOWN,SECRET_MARK);
+  out=out.split(/(\s+)/).map(w=>{
+    if(/^https?:\/\//i.test(w))return w;
+    return w.replace(/[A-Za-z0-9_\-+\/=.]{20,}/g,m=>(/[A-Za-z]/.test(m)&&/[0-9]/.test(m)&&!/^[\d.\-\/]+$/.test(m))?SECRET_MARK:m);
+  }).join('');
+  return out;
+}
+let lastScrubbed=[];
 function buildOutbox(lastSyncAt){
+  const hit=new Map();
+  const sc=o=>{if(o&&typeof o.title==='string'){const t=scrubSecrets(o.title);if(t!==o.title){hit.set(o.id||t,t);return Object.assign({},o,{title:t});}}return o;};
+  const ob=_buildOutbox(lastSyncAt);
+  ob.events_since_last_sync=ob.events_since_last_sync.map(sc);ob.recent_events=ob.recent_events.map(sc);ob.open_tasks=ob.open_tasks.map(sc);ob.done_last_14_days=ob.done_last_14_days.map(sc);
+  lastScrubbed=[...hit.values()];if(lastScrubbed.length)ob.scrubbed_titles=lastScrubbed.length;
+  return ob;
+}
+function _buildOutbox(lastSyncAt){
   const T=today();const since=lastSyncAt?new Date(lastSyncAt).toISOString():null;
   const recent=events.filter(e=>!since||e.ts>since);
   const open=items.filter(i=>i.status==='open'&&i.type!=='topic').map(i=>({id:i.id,extId:i.extId||null,title:i.title,date:i.date,list:i.list?((lists.find(l=>l.id===i.list)||{}).name||i.list):null,rollovers:i.rollovers||0,overdue:!!(i.date&&i.date<T)}));
@@ -1408,12 +1431,14 @@ async function _syncNow(manual){
     const lastSync=await DB.kget('lastSync');
     const stamp=new Date().toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'});
     try{await _pullDevices(true);}catch(e){syncLog('משיכת מכשירים לפני outbox נכשלה: '+(e.message||e));}
-    await ghPut(GH.outbox,JSON.stringify(buildOutbox(lastSync),null,1),'outbox: '+stamp);
+    let outErr=null;
+    try{await ghPut(GH.outbox,JSON.stringify(buildOutbox(lastSync),null,1),'outbox: '+stamp);}catch(e){outErr=e;}
     let backed=false;
     if(settings.backupPass){const env=await encryptJSON(exportData(),settings.backupPass);env.exported=new Date().toISOString();env.app=APP_VER;env.items=items.filter(i=>i.status!=='trash').length;await ghPut(GH.backup,JSON.stringify(env,null,1),'backup: '+stamp);backed=true;}
-    await DB.kset('lastSync',Date.now());await DB.kset('lastSyncErr','');
+    if(outErr)throw outErr;
+    await DB.kset('lastSync',Date.now());await DB.kset('lastSyncErr','');await DB.kset('lastScrubbed',lastScrubbed.slice(0,5));
     if(settings.backupPass){try{await _pushDevice(true);}catch(e){syncLog('דחיפת קובץ המכשיר נכשלה: '+(e.message||e));}}
-    if(manual)toast(backed?'✓ נשלח ל-Claude · הגיבוי הועלה':'✓ נשלח ל-Claude (בלי גיבוי — אין סיסמה)');
+    if(manual)toast((backed?'✓ נשלח ל-Claude · הגיבוי הועלה':'✓ נשלח ל-Claude (בלי גיבוי — אין סיסמה)')+(lastScrubbed.length?' · הוסתר מפתח ב-'+lastScrubbed.length+' כותרות':''));
   }catch(e){await DB.kset('lastSyncErr',(e&&e.message)||String(e));if(manual)toast('⚠ הסנכרון נכשל: '+((e&&e.message)||e),'נסה שוב',()=>syncNow(true));else logErr('סנכרון: '+((e&&e.message)||e));}
   syncing=false;updateStatus();if(view==='more')render();
 }
@@ -1427,7 +1452,7 @@ async function syncStatus(){
   if(lie)return {k:'warn',line:'⚠ קליטה מ-Claude נכשלה — לחץ לפרטים',card:'⚠ קליטה מ-Claude נכשלה',sub:String(lie).slice(0,100)+' · הנתונים שלך בטלפון בסדר'};
   if(!settings.ghToken)return {k:'off',line:'✓ נשמר בטלפון · ללא סנכרון',card:'נשמר בטלפון בלבד',sub:'כדי לגבות ולסנכרן — הזן טוקן GitHub וסיסמה בהגדרות'};
   const [ls,lse,lp,lpe,lpl]=await Promise.all([DB.kget('lastSync'),DB.kget('lastSyncErr'),DB.kget('lastPushDev'),DB.kget('lastPushDevErr'),DB.kget('lastPullDevErr')]);
-  if(lse||lpe)return {k:'warn',line:'⚠ נדרשת פעולה — הגדרות סנכרון',card:'⚠ הסנכרון נכשל',sub:(lse||lpe).slice(0,120)+' · הנתונים שמורים בטלפון'};
+  if(lse||lpe)return {k:'warn',line:'⚠ הסנכרון נכשל — לחץ לפרטים',card:'⚠ הסנכרון נכשל',sub:(lse||lpe).slice(0,200)+' · הנתונים שמורים בטלפון'};
   if(syncing||pushing)return {k:'pend',line:'✓ נשמר בטלפון · מסנכרן…',card:'⏳ מסנכרן…',sub:'שולח ל-GitHub'};
   if(dirty)return {k:'pend',line:'✓ נשמר בטלפון · ממתין לסנכרון',card:'⏳ ממתין לסנכרון',sub:'שינויים אחרונים יישלחו אוטומטית תוך 30 שניות'};
   const t=Math.max(ls||0,lp||0);
@@ -1438,7 +1463,7 @@ function updateStatus(){clearTimeout(statusT);statusT=setTimeout(async()=>{try{c
   const c=document.getElementById('statCard');if(c){c.className='card stat '+st.k;c.querySelector('.n').textContent=st.card;c.querySelector('.m').textContent=st.sub;const rb=c.querySelector('#retryRow')||c.querySelector('#retryBtn');if(rb)rb.style.display=st.k==='warn'?'':'none';}}catch(e){}},50);}
 document.addEventListener('click',e=>{if(e.target.closest('#statusLine')){moreSub=null;show('more');}});
 window.addEventListener('online',()=>{updateStatus();setTimeout(async()=>{try{await pullInbox();await render();}catch(e){}flushPush();autoSync();},1500);});window.addEventListener('offline',updateStatus);
-async function fillSyncLine(){const e=document.getElementById('syncInfo');if(!e)return;const last=await DB.kget('lastSync'),err=await DB.kget('lastSyncErr');e.textContent=(settings.ghToken?'':'לא מוגדר טוקן. ')+(last?'סנכרון אחרון: '+new Date(last).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'}):'עדיין לא סונכרן')+(settings.backupPass?' · גיבוי מוצפן פעיל':' · אין סיסמת גיבוי — נשלח רק דיווח')+(err?' · שגיאה אחרונה: '+err:'');}
+async function fillSyncLine(){const e=document.getElementById('syncInfo');if(!e)return;const last=await DB.kget('lastSync'),err=await DB.kget('lastSyncErr'),scr=await DB.kget('lastScrubbed');e.textContent=(settings.ghToken?'':'לא מוגדר טוקן. ')+(last?'סנכרון אחרון: '+new Date(last).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'}):'עדיין לא סונכרן')+(settings.backupPass?' · גיבוי מוצפן פעיל':' · אין סיסמת גיבוי — נשלח רק דיווח')+(err?' · שגיאה אחרונה: '+err:'')+(scr&&scr.length?' · בכותרות האלה הוסתר מפתח בקובץ שנשלח ל-Claude (כדאי להעביר את המפתח למנהל סיסמאות): '+scr.join(' | '):'');}
 async function restoreFromGitHub(){
   let env=null;
   try{const r=await fetch('backup.json?ts='+Date.now(),{cache:'no-store'});if(r.ok)env=await r.json();}catch(e){}
@@ -1691,7 +1716,7 @@ function handleShare(){
 }
 
 /* ===================== Update check ===================== */
-const APP_VER='0.36';
+const APP_VER='0.37';
 async function checkUpdate(manual){
   try{const r=await fetch('version.txt?ts='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
     if(/^\d+(\.\d+)*$/.test(v)&&v!==APP_VER){toast('יש גרסה חדשה ('+v+')','עדכן עכשיו',async()=>{if('serviceWorker' in navigator){const regs=await navigator.serviceWorker.getRegistrations();for(const g of regs)await g.unregister();}if(window.caches){for(const k of await caches.keys())await caches.delete(k);}location.replace(location.pathname+'?u='+Date.now());});}
